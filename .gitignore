@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.env
+data/raw/
+chroma_db/
+models/
+data/embeddings/
+node_modules/
+.ipynb_checkpoints/
+*.gguf
+*.safetensors
+*.bin

@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+sentence-transformers
+transformers
+chromadb
+requests
+lxml
+beautifulsoup4
+tqdm
+python-dotenv
