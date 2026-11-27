@@ -28,7 +28,7 @@ def show(r: dict) -> None:
         print("\n" + r["disclaimer"])
     if args.debug:
         print("\n--- debug ---")
-        print("emergency:", r["emergency"], "| insufficient:", r["insufficient"], "| model:", r["model"])
+        print("flag:", r["flag"], "| emergency:", r["emergency"], "| insufficient:", r["insufficient"], "| model:", r["model"])
         print("timings:", r["timings"])
         for h in r["retrieved"]:
             print(f"  retrieved [{h['score']}] {h['title']}")

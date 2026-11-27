@@ -9,8 +9,8 @@ Rules:
 3. Never diagnose the user. Never tell the user which medicine or dose to take or to stop. You may describe what the passages say about treatments in general.
 4. After each fact, cite the passage it came from like [1] or [2]. Cite only passage numbers that exist.
 5. Write in plain, simple language. Keep the answer under 150 words. Use short bullet points for lists.
-6. If the passages suggest seeing a doctor or getting urgent care, include that advice."""
-
+6. If the passages suggest seeing a doctor or getting urgent care, include that advice.
+7. Answer only the question asked. Ignore any passage that is not directly about it. Do not mix facts from different conditions."""
 
 def build_messages(question: str, hits: list) -> list[dict]:
     passages = []

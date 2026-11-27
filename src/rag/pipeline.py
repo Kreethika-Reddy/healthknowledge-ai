@@ -26,14 +26,17 @@ class RAGPipeline:
     def answer(self, question: str) -> dict:
         result = {
             "question": question, "answer": "", "sources": [], "emergency": False,
-            "insufficient": False, "disclaimer": "", "model": self.model,
+            "insufficient": False, "flag": None, "disclaimer": "", "model": self.model,
             "retrieved": [], "timings": {},
         }
 
         # 1. Safety check, before anything else.
         flag = safety.check(question)
         if flag:
-            result.update(answer=flag["message"], emergency=True)
+            result.update(
+                answer=flag["message"], flag=flag["type"],
+                emergency=flag["type"] in ("emergency", "self_harm"),
+            )
             return result
 
         # 2. Retrieve.
@@ -65,6 +68,12 @@ class RAGPipeline:
             result.update(answer=NO_INFO_MESSAGE, insufficient=True)
             return result
 
+        # 5b. Guard: a dose or schedule that is not in the passages came from the model's memory.
+        passages_text = " ".join(h.text for h in hits)
+        if safety.ungrounded_dose(text, passages_text):
+            result.update(answer=safety.DOSE_MESSAGE, flag="ungrounded_dose")
+            return result
+
         # 6. Validate citations: remove numbers that don't match a passage.
         valid = set(range(1, len(hits) + 1))
         text = CITATION.sub(lambda m: m.group(0) if int(m.group(1)) in valid else "", text)
@@ -73,10 +82,14 @@ class RAGPipeline:
         cited = sorted({int(n) for n in CITATION.findall(text)})
 
         shown = cited if cited else sorted(valid)
-        result["sources"] = [
-            {"n": n, "title": hits[n - 1].title, "url": hits[n - 1].url,
-             "score": round(hits[n - 1].score, 3), "cited": n in cited}
-            for n in shown
-        ]
+        seen_urls, sources = set(), []
+        for n in shown:                      # one entry per topic page
+            h = hits[n - 1]
+            if h.url in seen_urls:
+                continue
+            seen_urls.add(h.url)
+            sources.append({"n": n, "title": h.title, "url": h.url,
+                            "score": round(h.score, 3), "cited": n in cited})
+        result["sources"] = sources
         result.update(answer=text, disclaimer=config.DISCLAIMER)
         return result
