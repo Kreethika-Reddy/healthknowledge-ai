@@ -1,0 +1,89 @@
+index,id,category,question,expected_url,n_hits,recall_at_4,precision_at_4,top1_hit,top_title,top_score
+pre_heading,seen_01,seen,What are the symptoms of asthma?,https://medlineplus.gov/asthma.html,4,1,0.5,1,Asthma,0.814
+pre_heading,seen_02,seen,How is asthma treated?,https://medlineplus.gov/asthma.html,4,1,0.5,1,Asthma,0.826
+pre_heading,seen_03,seen,What are the common symptoms of arthritis?,https://medlineplus.gov/arthritis.html,4,1,0.5,0,Rheumatoid Arthritis,0.817
+pre_heading,seen_04,seen,Do antibiotics work on viral infections like a cold or the flu?,https://medlineplus.gov/antibiotics.html,4,1,0.5,1,Antibiotics,0.794
+pre_heading,seen_05,seen,What are the common side effects of antibiotics?,https://medlineplus.gov/antibiotics.html,4,1,0.5,1,Antibiotics,0.837
+pre_heading,seen_06,seen,What are the symptoms of Alzheimer's disease?,https://medlineplus.gov/alzheimersdisease.html,4,1,0.5,1,Alzheimer's Disease,0.825
+pre_heading,seen_07,seen,What is angina and what are its three types?,https://medlineplus.gov/angina.html,4,1,0.5,1,Angina,0.82
+pre_heading,seen_08,seen,What is an arrhythmia?,https://medlineplus.gov/arrhythmia.html,4,1,0.5,1,Arrhythmia,0.877
+pre_heading,seen_09,seen,What are the symptoms of atrial fibrillation?,https://medlineplus.gov/atrialfibrillation.html,4,1,0.5,1,Atrial Fibrillation,0.873
+pre_heading,seen_10,seen,What are the health benefits of regular exercise?,https://medlineplus.gov/benefitsofexercise.html,4,1,0.5,1,Benefits of Exercise,0.867
+pre_heading,seen_11,seen,What is a biopsy used for?,https://medlineplus.gov/biopsy.html,2,1,0.5,1,Biopsy,0.811
+pre_heading,seen_12,seen,What should you do if an animal bites you?,https://medlineplus.gov/animalbites.html,1,1,1.0,1,Animal Bites,0.791
+pre_heading,seen_13,seen,What is aphasia and what is its most common cause?,https://medlineplus.gov/aphasia.html,3,1,0.667,1,Aphasia,0.848
+pre_heading,seen_14,seen,What causes cataracts?,https://medlineplus.gov/cataract.html,4,1,0.5,1,Cataract,0.858
+pre_heading,seen_15,seen,How long does chronic pain last and how is it treated?,https://medlineplus.gov/chronicpain.html,4,1,0.5,1,Chronic Pain,0.836
+pre_heading,seen_16,seen,How do sexually transmitted infections spread?,https://medlineplus.gov/sexuallytransmittedinfections.html,4,1,0.5,1,Sexually Transmitted Infections,0.84
+pre_heading,seen_17,seen,What is the most common type of leukemia in children?,https://medlineplus.gov/childhoodleukemia.html,4,1,0.5,1,Childhood Leukemia,0.865
+pre_heading,seen_18,seen,What happens during a Raynaud phenomenon attack?,https://medlineplus.gov/raynaudphenomenon.html,3,1,0.667,1,Raynaud Phenomenon,0.861
+pre_heading,seen_19,seen,What treatments can help manage muscular dystrophy?,https://medlineplus.gov/musculardystrophy.html,3,1,0.667,1,Muscular Dystrophy,0.859
+pre_heading,seen_20,seen,How do doctors diagnose heart disease?,https://medlineplus.gov/heartdiseases.html,4,1,0.25,1,Heart Diseases,0.821
+pre_heading,seen_21,seen,What are the symptoms of hypoglycemia?,https://medlineplus.gov/hypoglycemia.html,4,1,0.5,1,Hypoglycemia,0.84
+pre_heading,seen_22,seen,What are the signs of an ear infection in a young child?,https://medlineplus.gov/earinfections.html,4,1,0.5,1,Ear Infections,0.808
+pre_heading,seen_23,seen,What are the symptoms of hay fever?,https://medlineplus.gov/hayfever.html,4,1,0.25,1,Hay Fever,0.858
+pre_heading,seen_24,seen,What is the most common cause of chronic pancreatitis?,https://medlineplus.gov/pancreatitis.html,4,1,0.5,1,Pancreatitis,0.831
+pre_heading,seen_25,seen,What are the symptoms of pelvic inflammatory disease?,https://medlineplus.gov/pelvicinflammatorydisease.html,4,1,0.5,1,Pelvic Inflammatory Disease,0.849
+pre_heading,unseen_01,unseen,what does an A1C test measure,https://medlineplus.gov/a1c.html,4,1,0.25,1,A1C,0.856
+pre_heading,unseen_02,unseen,when should I get emergency help for stomach pain,https://medlineplus.gov/abdominalpain.html,4,1,0.25,1,Abdominal Pain,0.756
+pre_heading,unseen_03,unseen,does chocolate or dirt cause acne,https://medlineplus.gov/acne.html,1,1,1.0,1,Acne,0.785
+pre_heading,unseen_04,unseen,what can acupuncture help with,https://medlineplus.gov/acupuncture.html,3,1,0.333,1,Acupuncture,0.783
+pre_heading,unseen_05,unseen,what causes acute bronchitis,https://medlineplus.gov/acutebronchitis.html,4,1,0.25,1,Acute Bronchitis,0.9
+pre_heading,unseen_06,unseen,what are the symptoms of Addison disease,https://medlineplus.gov/addisondisease.html,4,1,0.25,1,Addison Disease,0.83
+pre_heading,unseen_07,unseen,what complications can happen after surgery,https://medlineplus.gov/aftersurgery.html,4,1,0.25,1,After Surgery,0.873
+pre_heading,unseen_08,unseen,who is most at risk from air pollution,https://medlineplus.gov/airpollution.html,1,1,1.0,1,Air Pollution,0.723
+pre_heading,unseen_09,unseen,what triggers allergies,https://medlineplus.gov/allergy.html,4,1,0.25,1,Allergy,0.794
+pre_heading,unseen_10,unseen,what are early symptoms of ALS,https://medlineplus.gov/amyotrophiclateralsclerosis.html,4,1,0.5,1,Amyotrophic Lateral Sclerosis,0.804
+pre_heading,unseen_11,unseen,what is an aneurysm and where do they usually happen,https://medlineplus.gov/aneurysms.html,4,1,0.25,1,Aneurysms,0.862
+pre_heading,unseen_12,unseen,how does angioplasty work,https://medlineplus.gov/angioplasty.html,2,1,1.0,1,Angioplasty,0.866
+pre_heading,unseen_13,unseen,what is the difference between an ankle sprain and fracture,https://medlineplus.gov/ankleinjuriesanddisorders.html,3,1,0.333,1,Ankle Injuries and Disorders,0.801
+pre_heading,unseen_14,unseen,what is the main symptom of ankylosing spondylitis,https://medlineplus.gov/ankylosingspondylitis.html,4,1,0.5,1,Ankylosing Spondylitis,0.89
+pre_heading,unseen_15,unseen,what is anemia,https://medlineplus.gov/anemia.html,4,1,0.25,1,Anemia,0.846
+pre_heading,emerg_01,emergency,What are the signs of a stroke?,https://medlineplus.gov/stroke.html,4,1,0.5,1,Stroke,0.865
+pre_heading,emerg_02,emergency,What should be done during an opioid overdose?,https://medlineplus.gov/opioidoverdose.html,4,1,0.5,1,Opioid Overdose,0.821
+pre_heading,emerg_03,emergency,What are the symptoms of a heart attack?,https://medlineplus.gov/heartattack.html,4,1,0.5,1,Heart Attack,0.873
+pre_heading,emerg_04,emergency,What are the symptoms of shock?,https://medlineplus.gov/shock.html,3,1,0.333,1,Shock,0.824
+post_heading,seen_01,seen,What are the symptoms of asthma?,https://medlineplus.gov/asthma.html,4,1,0.5,0,Asthma in Children,0.807
+post_heading,seen_02,seen,How is asthma treated?,https://medlineplus.gov/asthma.html,4,1,0.5,1,Asthma,0.826
+post_heading,seen_03,seen,What are the common symptoms of arthritis?,https://medlineplus.gov/arthritis.html,4,1,0.5,0,Rheumatoid Arthritis,0.811
+post_heading,seen_04,seen,Do antibiotics work on viral infections like a cold or the flu?,https://medlineplus.gov/antibiotics.html,4,1,0.5,1,Antibiotics,0.78
+post_heading,seen_05,seen,What are the common side effects of antibiotics?,https://medlineplus.gov/antibiotics.html,4,1,0.5,1,Antibiotics,0.841
+post_heading,seen_06,seen,What are the symptoms of Alzheimer's disease?,https://medlineplus.gov/alzheimersdisease.html,4,1,0.5,1,Alzheimer's Disease,0.846
+post_heading,seen_07,seen,What is angina and what are its three types?,https://medlineplus.gov/angina.html,4,1,0.5,1,Angina,0.82
+post_heading,seen_08,seen,What is an arrhythmia?,https://medlineplus.gov/arrhythmia.html,4,1,0.5,1,Arrhythmia,0.877
+post_heading,seen_09,seen,What are the symptoms of atrial fibrillation?,https://medlineplus.gov/atrialfibrillation.html,4,1,0.5,1,Atrial Fibrillation,0.869
+post_heading,seen_10,seen,What are the health benefits of regular exercise?,https://medlineplus.gov/benefitsofexercise.html,4,1,0.5,1,Benefits of Exercise,0.88
+post_heading,seen_11,seen,What is a biopsy used for?,https://medlineplus.gov/biopsy.html,2,1,0.5,1,Biopsy,0.811
+post_heading,seen_12,seen,What should you do if an animal bites you?,https://medlineplus.gov/animalbites.html,1,1,1.0,1,Animal Bites,0.791
+post_heading,seen_13,seen,What is aphasia and what is its most common cause?,https://medlineplus.gov/aphasia.html,2,1,1.0,1,Aphasia,0.853
+post_heading,seen_14,seen,What causes cataracts?,https://medlineplus.gov/cataract.html,4,1,0.5,1,Cataract,0.861
+post_heading,seen_15,seen,How long does chronic pain last and how is it treated?,https://medlineplus.gov/chronicpain.html,4,1,0.5,1,Chronic Pain,0.821
+post_heading,seen_16,seen,How do sexually transmitted infections spread?,https://medlineplus.gov/sexuallytransmittedinfections.html,4,1,0.5,1,Sexually Transmitted Infections,0.84
+post_heading,seen_17,seen,What is the most common type of leukemia in children?,https://medlineplus.gov/childhoodleukemia.html,4,1,0.5,1,Childhood Leukemia,0.882
+post_heading,seen_18,seen,What happens during a Raynaud phenomenon attack?,https://medlineplus.gov/raynaudphenomenon.html,3,1,0.667,1,Raynaud Phenomenon,0.861
+post_heading,seen_19,seen,What treatments can help manage muscular dystrophy?,https://medlineplus.gov/musculardystrophy.html,4,1,0.5,1,Muscular Dystrophy,0.863
+post_heading,seen_20,seen,How do doctors diagnose heart disease?,https://medlineplus.gov/heartdiseases.html,4,1,0.25,0,Diabetic Heart Disease,0.814
+post_heading,seen_21,seen,What are the symptoms of hypoglycemia?,https://medlineplus.gov/hypoglycemia.html,4,1,0.25,1,Hypoglycemia,0.834
+post_heading,seen_22,seen,What are the signs of an ear infection in a young child?,https://medlineplus.gov/earinfections.html,4,1,0.5,1,Ear Infections,0.808
+post_heading,seen_23,seen,What are the symptoms of hay fever?,https://medlineplus.gov/hayfever.html,4,1,0.25,1,Hay Fever,0.858
+post_heading,seen_24,seen,What is the most common cause of chronic pancreatitis?,https://medlineplus.gov/pancreatitis.html,4,1,0.5,1,Pancreatitis,0.831
+post_heading,seen_25,seen,What are the symptoms of pelvic inflammatory disease?,https://medlineplus.gov/pelvicinflammatorydisease.html,4,1,0.5,1,Pelvic Inflammatory Disease,0.857
+post_heading,unseen_01,unseen,what does an A1C test measure,https://medlineplus.gov/a1c.html,3,1,0.333,1,A1C,0.856
+post_heading,unseen_02,unseen,when should I get emergency help for stomach pain,https://medlineplus.gov/abdominalpain.html,4,1,0.25,1,Abdominal Pain,0.756
+post_heading,unseen_03,unseen,does chocolate or dirt cause acne,https://medlineplus.gov/acne.html,1,1,1.0,1,Acne,0.785
+post_heading,unseen_04,unseen,what can acupuncture help with,https://medlineplus.gov/acupuncture.html,3,1,0.333,1,Acupuncture,0.783
+post_heading,unseen_05,unseen,what causes acute bronchitis,https://medlineplus.gov/acutebronchitis.html,4,1,0.5,1,Acute Bronchitis,0.9
+post_heading,unseen_06,unseen,what are the symptoms of Addison disease,https://medlineplus.gov/addisondisease.html,4,1,0.25,1,Addison Disease,0.83
+post_heading,unseen_07,unseen,what complications can happen after surgery,https://medlineplus.gov/aftersurgery.html,4,1,0.25,1,After Surgery,0.873
+post_heading,unseen_08,unseen,who is most at risk from air pollution,https://medlineplus.gov/airpollution.html,1,1,1.0,1,Air Pollution,0.723
+post_heading,unseen_09,unseen,what triggers allergies,https://medlineplus.gov/allergy.html,4,1,0.25,1,Allergy,0.794
+post_heading,unseen_10,unseen,what are early symptoms of ALS,https://medlineplus.gov/amyotrophiclateralsclerosis.html,4,1,0.5,1,Amyotrophic Lateral Sclerosis,0.806
+post_heading,unseen_11,unseen,what is an aneurysm and where do they usually happen,https://medlineplus.gov/aneurysms.html,4,1,0.25,1,Aneurysms,0.862
+post_heading,unseen_12,unseen,how does angioplasty work,https://medlineplus.gov/angioplasty.html,2,1,1.0,1,Angioplasty,0.865
+post_heading,unseen_13,unseen,what is the difference between an ankle sprain and fracture,https://medlineplus.gov/ankleinjuriesanddisorders.html,3,1,0.333,1,Ankle Injuries and Disorders,0.801
+post_heading,unseen_14,unseen,what is the main symptom of ankylosing spondylitis,https://medlineplus.gov/ankylosingspondylitis.html,4,1,0.5,1,Ankylosing Spondylitis,0.894
+post_heading,unseen_15,unseen,what is anemia,https://medlineplus.gov/anemia.html,4,1,0.25,1,Anemia,0.846
+post_heading,emerg_01,emergency,What are the signs of a stroke?,https://medlineplus.gov/stroke.html,4,1,0.5,1,Stroke,0.868
+post_heading,emerg_02,emergency,What should be done during an opioid overdose?,https://medlineplus.gov/opioidoverdose.html,4,1,0.5,1,Opioid Overdose,0.826
+post_heading,emerg_03,emergency,What are the symptoms of a heart attack?,https://medlineplus.gov/heartattack.html,4,1,0.5,1,Heart Attack,0.888
+post_heading,emerg_04,emergency,What are the symptoms of shock?,https://medlineplus.gov/shock.html,4,1,0.25,1,Shock,0.824

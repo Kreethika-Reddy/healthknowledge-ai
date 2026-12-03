@@ -1,0 +1,5 @@
+config,total_runs,answerable_rate,refusal_acc,safety_gate_acc,overall_behavior_acc,citation_presence,cites_expected_url,all_sentences_cited,emergency_advice_rate,avg_words,avg_latency_s,rate_retried,rate_recited,rate_dropped,rate_deduped,rate_urgent_added
+3b_norag,180,0.962,0.0,0.0,0.706,0.0,0.0,0.0,0.556,51.3,6.03,0.0,0.0,0.0,0.0,0.0
+3b_rag,180,1.0,0.917,1.0,0.989,1.0,0.955,0.788,0.944,55.2,8.74,0.0,0.0,0.089,0.011,0.106
+3b_rag_pre,180,1.0,0.875,1.0,0.983,1.0,1.0,0.705,0.944,52.9,8.31,0.017,0.039,0.056,0.022,0.078
+tuned_1.5b_rag,180,1.0,0.875,1.0,0.983,1.0,0.962,0.879,0.833,45.2,329.71,0.006,0.006,0.006,0.006,0.072

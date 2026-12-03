@@ -1,0 +1,12 @@
+venv/
+backups/
+models/
+data/raw/
+data/embeddings/
+chroma_db/
+frontend/node_modules/
+frontend/dist/
+.pytest_cache/
+__pycache__/
+*.pyc
+.git/

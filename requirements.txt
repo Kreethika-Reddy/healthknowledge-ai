@@ -3,9 +3,14 @@ pandas
 scikit-learn
 sentence-transformers
 transformers
+peft
 chromadb
 requests
 lxml
 beautifulsoup4
 tqdm
 python-dotenv
+fastapi
+uvicorn
+pytest
+httpx

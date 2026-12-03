@@ -32,33 +32,47 @@ def split_long(unit: str, max_words: int) -> list[str]:
     words = unit.split()
     return [" ".join(words[i:i + max_words]) for i in range(0, len(words), max_words)]
 
-
 def chunk_text(text: str, max_words: int, overlap_words: int) -> list[str]:
     units = []
     for u in to_units(text):
         units.extend(split_long(u, max_words) if wc(u) > max_words else [u])
 
+    # Track the latest heading ("...?") active before each unit.
+    active_heading = []
+    latest = None
+    for u in units:
+        active_heading.append(latest)
+        if u.endswith("?"):
+            latest = u
+
     chunks, current, current_words = [], [], 0
     new_in_current = 0  # units in `current` that were not carried over as overlap
-    for u in units:
+    for idx, u in enumerate(units):
         n = wc(u)
         if current and current_words + n > max_words:
-            chunks.append("\n".join(current))
+            chunks.append(current)
             # carry over the last few units as overlap
             carry, carry_words = [], 0
-            for prev in reversed(current):
-                if carry_words + wc(prev) > overlap_words:
+            for prev_idx, prev_u in reversed(current):
+                if carry_words + wc(prev_u) > overlap_words:
                     break
-                carry.insert(0, prev)
-                carry_words += wc(prev)
+                carry.insert(0, (prev_idx, prev_u))
+                carry_words += wc(prev_u)
             current, current_words, new_in_current = carry, carry_words, 0
-        current.append(u)
+        current.append((idx, u))
         current_words += n
         new_in_current += 1
     if current and new_in_current > 0:  # skip a chunk made only of overlap
-        chunks.append("\n".join(current))
-    return chunks
+        chunks.append(current)
 
+    out = []
+    for c in chunks:
+        first_idx, first_u = c[0]
+        lines = [u for _, u in c]
+        if not first_u.endswith("?") and active_heading[first_idx]:
+            lines.insert(0, active_heading[first_idx])
+        out.append("\n".join(lines))
+    return out
 
 def build(max_words: int, overlap_words: int) -> list[dict]:
     out = []

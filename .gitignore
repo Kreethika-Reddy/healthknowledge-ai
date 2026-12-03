@@ -6,8 +6,16 @@ data/raw/
 chroma_db/
 models/
 data/embeddings/
+backups/
 node_modules/
+frontend/dist/
+.pytest_cache/
 .ipynb_checkpoints/
 *.gguf
 *.safetensors
 *.bin
+data/eval/phase10_runs.jsonl
+data/eval/phase10_runs.csv
+data/eval/manual_grade_sheet.csv
+data/eval/manual_answers_compact.txt
+data/eval/topic_preview.txt

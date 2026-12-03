@@ -1,0 +1,1833 @@
+#1 [refusal] gold=Acne
+Q: What are some common myths about what causes acne?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#2 [answer] gold=Bruises
+Q: What color changes can I expect my bruise to go through?
+A: Your bruise will start off a reddish color [1], then turn bluish-purple and greenish-yellow before returning to normal.
+----------------------------------------------------------------------
+#3 [refusal] gold=Refractive Errors
+Q: What are the common types of refractive errors?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#4 [refusal] gold=Atrial Fibrillation
+Q: What causes atrial fibrillation?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#5 [answer] gold=Movement Disorders
+Q: What are some common movement disorders and what causes them?
+A: Some common movement disorders include Ataxia, Dystonia, Huntington's disease, Parkinson's disease, Tourette syndrome, and Essential tremor [1]. Causes of movement disorders include Genetics, Infections, Medicines, Damage to the brain, spinal cord, or peripheral nerves, Metabolic disorders, Stroke and vascular diseases, and Toxins [1].
+----------------------------------------------------------------------
+#6 [answer] gold=Sarcoidosis
+Q: What causes sarcoidosis and who is more likely to develop it?
+A: Sarcoidosis is caused by inflammation in the immune system cells forming granulomas [2]. This inflammation might be triggered by infections and certain environmental substances like insecticides and mold [2]. Anyone can develop sarcoidosis, but you are more likely to have it if you are older, especially over age 55 [2], live or work near substances that may cause inflammation [2], have a close relative who has sarcoidosis [2], or take certain medicines such as some types of HIV medicines and monoclonal antibodies [2].
+----------------------------------------------------------------------
+#7 [answer] gold=Bowel Incontinence
+Q: What are the main causes of bowel incontinence?
+A: Bowel incontinence is caused by issues such as constipation [1], damage to muscles or nerves of the anus and rectum [1], diarrhea [1], and pelvic floor disorders [1].
+----------------------------------------------------------------------
+#8 [refusal] gold=Stress
+Q: How can I manage long-term stress?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#9 [refusal] gold=Salivary Gland Cancer
+Q: What are the symptoms of salivary gland cancer?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#10 [answer] gold=Ovarian Disorders
+Q: What are some common ovarian disorders?
+A: Some common ovarian disorders include ovarian cysts [2], polycystic ovary syndrome (PCOS) [2], and primary ovarian insufficiency [2].
+----------------------------------------------------------------------
+#11 [answer] gold=Reflux in Infants
+Q: What are the treatment options for my baby's GERD?
+A: - For your infant's GERD, feeding changes are recommended first [2].
+- If feeding changes are not enough, medicines to reduce stomach acid may be prescribed [2].
+- Medicines aren't usually needed, and are suggested only if your baby still has symptoms and has tried feeding changes [2].
+- If medicines don't help, surgery is rarely needed for GERD in babies [2].
+----------------------------------------------------------------------
+#12 [refusal] gold=Heroin
+Q: What are the short-term and long-term effects of heroin use?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#13 [refusal] gold=Abdominal Pain
+Q: What are some common causes of abdominal pain, and when should I see a doctor?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#14 [answer] gold=Endometriosis
+Q: What treatments are available for endometriosis pain?
+A: - Pain relievers, including nonsteroidal anti-inflammatory drugs (NSAIDS) such as ibuprofen [1].
+- Prescription medicine specifically for endometriosis [1].
+- Hormone therapy, which stops the ovaries from making hormones [1].
+----------------------------------------------------------------------
+#15 [refusal] gold=How to Prevent Diabetes
+Q: Who is at risk for type 2 diabetes?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#16 [answer] gold=Parkinson's Disease
+Q: What are the main symptoms of Parkinson's disease?
+A: - Trembling of hands, arms, legs, jaw and face [1].
+- Stiffness of the arms, legs and trunk [1].
+- Slowness of movement [1].
+- Poor balance and coordination [1].
+----------------------------------------------------------------------
+#17 [answer] gold=School Health
+Q: What does a school do to promote children's health?
+A: - Schools teach children about health and promote healthy behaviors [1].
+- Schools provide physical education classes to give children a chance to get exercise [1].
+- Schools prevent risky behaviors such as alcohol and tobacco use or bullying and cyberbullying [1].
+- Schools encourage healthy habits like exercise and healthy eating [1].
+- Schools deal with specific health problems in students, such as asthma, obesity, and infectious diseases [1].
+- Schools ensure the school building and environment is a safe and healthy place for your child [1].
+----------------------------------------------------------------------
+#18 [answer] gold=Gout
+Q: Who is more likely to develop gout?
+A: Many people develop gout [1]. You are more likely to get it if you [1]:
+- Are male [1];
+- Are older; it usually develops in middle age [1];
+- Have obesity [1];
+- Have certain health conditions, such as [1]:
+- Heart failure [1];
+- High blood pressure [1];
+- Metabolic syndrome [1];
+- Chronic kidney disease [1];
+- Conditions that cause your cells to break down more quickly, such as psoriasis or some cancers [1];
+- Rare genetic conditions that lead to increased uric acid [1];
+- Have a family history of gout [1].
+----------------------------------------------------------------------
+#19 [answer] gold=Talking With Your Doctor
+Q: What should I do if I don't understand something my doctor says during an appointment?
+A: If you don't understand something your doctor or provider says, ask questions until you do understand [1].
+----------------------------------------------------------------------
+#20 [answer] gold=Esophagus Disorders
+Q: What are the most common esophagus disorders?
+A: The most common esophagus disorders are gastroesophageal reflux disease (GERD) [2].
+----------------------------------------------------------------------
+#21 [answer] gold=G6PD Deficiency
+Q: What are the most common symptoms of G6PD deficiency?
+A: - Paleness [2].
+- Jaundice [2].
+- Dark urine [2].
+- Fatigue [2].
+- Shortness of breath [2].
+- Enlarged spleen [2].
+- Rapid heart rate [2].
+----------------------------------------------------------------------
+#22 [answer] gold=Insomnia
+Q: What are some serious problems insomnia can cause?
+A: Insomnia can cause serious problems such as daytime sleepiness and a lack of energy [2]. It also can make you feel anxious, depressed, or irritable [2]. You may have trouble focusing on tasks, paying attention, learning, and remembering [2]. Insomnia also can cause other serious problems, including feeling drowsy while driving, which could lead to a car accident [2].
+----------------------------------------------------------------------
+#23 [answer] gold=Dry Mouth
+Q: What are the main functions of saliva and why is it important for our health?
+A: - Saliva, also known as spit, is made by salivary glands [1].
+- It helps keep you and your mouth healthy by moistening and breaking down foods, washing away small food pieces, and fighting against infections of the mouth and throat [1].
+- Antibodies in saliva are proteins that your immune system makes to fight foreign substances like viruses and bacteria [1].
+----------------------------------------------------------------------
+#24 [refusal] gold=Smallpox
+Q: What are the main causes and impacts of smallpox?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#25 [answer] gold=Scleroderma
+Q: What are the treatments for scleroderma?
+A: The treatments for scleroderma may include medicines to help lower swelling, manage pain, control other symptoms, and prevent complications [2].
+----------------------------------------------------------------------
+#26 [answer] gold=Paget's Disease of Bone
+Q: What are the treatments for Paget's disease of the bone?
+A: The treatments for Paget's disease of bone include medicines [2]. The most common type of medicine used is bisphosphonates [2]. These medicines help reduce bone pain and stop or slow down the progress of the disease [2]. Sometimes, surgery is needed for certain complications of the disease [2]. Surgical options include allowing fractures to heal in a better position, replacing joints like the knee and hip when there is severe arthritis, re-aligning deformed bones to reduce pain in weight-bearing joints, especially the knees, and reducing pressure on a nerve if the enlargement of the skull or spine affects the nervous system [2].
+----------------------------------------------------------------------
+#27 [answer] gold=Respiratory Failure
+Q: What are some treatments for respiratory failure?
+A: - Treatment for respiratory failure depends on whether it is acute or chronic [2].
+- For acute respiratory failure, treatment may include treatment in an intensive care unit at a hospital [2].
+- For chronic respiratory failure, treatment can be at home or in a long-term care center [2].
+- Treatments may include oxygen therapy through a nasal cannula or a mask [2].
+- Another treatment option is a tracheostomy, which involves a surgically-made hole in the neck for a breathing tube [2].
+----------------------------------------------------------------------
+#28 [refusal] gold=Opioid Overdose
+Q: Can an opioid overdose be prevented?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#29 [refusal] gold=Aspergillosis
+Q: What are the symptoms and most common causes of allergic bronchopulmonary aspergillosis (ABPA)?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#30 [answer] gold=Tremor
+Q: What are the different types of tremor?
+A: - Essential tremor, sometimes called benign essential tremor or familial tremor, affects both hands and arms while moving [1].
+- Parkinsonian tremor, a common symptom in Parkinson's disease, is another type of tremor [1].
+----------------------------------------------------------------------
+#31 [refusal] gold=Caffeine
+Q: What are the risks of energy drinks, especially when consumed with alcohol?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#32 [refusal] gold=Cholesterol Levels: What You Need to Know
+Q: What are some ways to lower my cholesterol levels?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#33 [answer] gold=Cardiac Rehabilitation
+Q: What are the main goals of cardiac rehabilitation programs?
+A: The main goals of cardiac rehabilitation programs are to help people return to an active life and reduce the risk of further heart problems [2].
+----------------------------------------------------------------------
+#34 [refusal] gold=Stuttering
+Q: What treatments are available for stuttering?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#35 [refusal] gold=Elbow Injuries and Disorders
+Q: What are some common causes of elbow pain?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#36 [refusal] gold=Dystonia
+Q: What are the main symptoms of dystonia, and who can get it?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#37 [answer] gold=First Aid
+Q: What items should be in a basic first aid kit?
+A: - A basic first aid kit should include: adhesive bandages [2].
+- Sterile gauze pads [2].
+- Adhesive tape [2].
+- Antiseptic wipes [2].
+- Disposable gloves [2].
+- Scissors [2].
+- A first-aid guide [2].
+----------------------------------------------------------------------
+#38 [answer] gold=Dislocated Shoulder
+Q: What causes a dislocated shoulder?
+A: - Sports injuries [2].
+- Accidents, including traffic accidents [2].
+- Falling on your shoulder or outstretched arm [2].
+- Seizures and electric shocks, which can cause muscle contractions that pull the arm out of place [2].
+----------------------------------------------------------------------
+#39 [refusal] gold=Raynaud Phenomenon
+Q: What are the two main types of Raynaud phenomenon and what causes them?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#40 [answer] gold=Psychotic Disorders
+Q: What are the main symptoms of psychotic disorders?
+A: - People with psychotic disorders experience abnormal thinking and perceptions [2].
+- The main symptoms include delusions and hallucinations [2].
+- Delusions are false beliefs, such as thinking someone is plotting against you or that the TV is sending you secret messages [2].
+- Hallucinations are false perceptions, such as hearing, seeing, or feeling something that is not there [2].
+----------------------------------------------------------------------
+#41 [answer] gold=Sudden Cardiac Arrest
+Q: What are the symptoms of sudden cardiac arrest?
+A: - Loss of consciousness [1].
+- Racing heartbeat or feeling dizzy or light-headed [1].
+- Chest pain, shortness of breath, nausea, or vomiting [1].
+----------------------------------------------------------------------
+#42 [answer] gold=Trigeminal Neuralgia
+Q: What are the common symptoms of trigeminal neuralgia?
+A: Trigeminal neuralgia (TN) causes extreme, sudden burning or shock-like pain on one side of the face [2].
+----------------------------------------------------------------------
+#43 [answer] gold=CT Scans
+Q: What is a CT scan and what does it do?
+A: A CT scan is a type of medical imaging test that uses special x-ray equipment to make detailed pictures of the inside of your body [1]. It produces cross-sectional pictures, which are like slices of the body [1]. These images show the size and structure of organs, bones, and other tissues [1]. CT scans can also be combined to create 3-dimensional (3D) views [1]. They are used to diagnose, treat, and monitor many health conditions [1].
+----------------------------------------------------------------------
+#44 [answer] gold=Intimate Partner Violence
+Q: What are the different types of abuse in intimate partner violence?
+A: Intimate Partner Violence (IPV) includes different types of abuse such as physical violence, sexual violence, emotional abuse, economic abuse, and stalking [1].
+----------------------------------------------------------------------
+#45 [answer] gold=Irritable Bowel Syndrome
+Q: What are the main symptoms of irritable bowel syndrome?
+A: - Abdominal cramping [2].
+- Bloating [2].
+- Change in bowel habits [2].
+----------------------------------------------------------------------
+#46 [answer] gold=Benefits of Exercise
+Q: What are some ways to make exercise more enjoyable and less boring?
+A: - Try listening to music or watching TV while you exercise [1].
+- Mix things up a little bit - if you stick with just one type of exercise, you might get bored [1].
+- Try doing a combination of activities [1].
+- Find activities that you can do even when the weather is bad [1].
+----------------------------------------------------------------------
+#47 [refusal] gold=Bipolar Disorder
+Q: How is bipolar disorder diagnosed?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#48 [refusal] gold=Throat Disorders
+Q: What are the most common causes of a sore throat?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#49 [answer] gold=Family Issues
+Q: What are some important ways families can stay strong and supportive, even when they face challenges?
+A: Families can stay strong and supportive by listening to each other and working to resolve conflicts [2]. Conflicts are a part of family life and can be due to various issues such as illness, disability, addiction, job loss, school problems, and marital issues [2].
+----------------------------------------------------------------------
+#50 [refusal] gold=Drinking Water
+Q: How does my water get treated to make it safe to drink?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#51 [answer] gold=Wounds and Injuries
+Q: What are some common types of injuries besides cuts and scrapes?
+A: - Animal bites [1].
+- Bruises [1].
+- Burns [1].
+- Dislocations [1].
+- Electrical injuries [1].
+- Fractures (broken bones) [1].
+- Sprains and strains [1].
+----------------------------------------------------------------------
+#52 [answer] gold=Drugs and Young People
+Q: Why are drugs especially dangerous for young people?
+A: Young people's brains are growing and developing until they are their mid-20's [2]. This is especially true of the prefrontal cortex, which is used for making decisions [2]. Taking drugs when young can interfere with developmental processes occurring in the brain [2]. It can also affect their decision-making [2].
+----------------------------------------------------------------------
+#53 [answer] gold=Wrist Injuries and Disorders
+Q: What are some common wrist injuries and disorders?
+A: - Carpal tunnel syndrome, which happens when a nerve that runs from your forearm into your palm becomes squeezed at the wrist [2].
+- Ganglion cysts, which are noncancerous lumps or masses [2].
+- Gout, which is a form of arthritis caused by a buildup of uric acid in your joints [2].
+- Fractures (broken bones) [2].
+- Osteoarthritis, the most common type of arthritis [2].
+- Sprains and strains, which are injuries to ligaments and injuries to muscles or tendons [2].
+- Tendinitis, inflammation of a tendon, usually due to overuse [2].
+----------------------------------------------------------------------
+#54 [answer] gold=Vaginal Bleeding
+Q: What are some common causes of abnormal vaginal bleeding in women?
+A: - Abnormal vaginal bleeding in women can be caused by uterine fibroids or polyps [2].
+- It can also be due to hormone problems [2].
+- Hormone pills, such as birth control pills and hormone therapy for menopause, can cause abnormal bleeding [2].
+- Cancer of the cervix, ovaries, uterus, or vagina can lead to abnormal bleeding [2].
+- Thyroid problems can cause abnormal vaginal bleeding [2].
+- Bleeding during pregnancy can have several different causes [2].
+----------------------------------------------------------------------
+#55 [refusal] gold=West Nile Virus
+Q: How can West Nile Virus be prevented?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#56 [refusal] gold=Carpal Tunnel Syndrome
+Q: What causes carpal tunnel syndrome?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#57 [answer] gold=Crohn's Disease
+Q: What are the common symptoms of Crohn's disease?
+A: Common symptoms of Crohn's disease include diarrhea [1], cramping and pain in the abdomen [1], weight loss [1], anemia [1], eye redness or pain [1], fatigue [1], fever [1], joint pain or soreness [1], nausea or loss of appetite [1], and skin changes involving red, tender bumps under the skin [1].
+----------------------------------------------------------------------
+#58 [answer] gold=Preterm Labor
+Q: What are the symptoms of preterm labor?
+A: Symptoms of preterm labor include contractions every 10 minutes or more often, leaking fluid or bleeding from the vagina, feeling of pressure in the pelvis, low, dull backache, cramps that feel like menstrual cramps, and abdominal cramps with or without diarrhea [2].
+----------------------------------------------------------------------
+#59 [answer] gold=MRI Scans
+Q: What are the typical next steps after an MRI scan?
+A: After most MRI scans, you can return to normal activities right away [1]. If you were given medicine to help you relax, someone will need to take you home [1].
+----------------------------------------------------------------------
+#60 [refusal] gold=Inhalants
+Q: Can inhalant misuse be prevented?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#61 [answer] gold=Body Lice
+Q: What are the main treatments for getting rid of body lice?
+A: - The main treatment for body lice is to improve personal hygiene [1].
+- This includes regular showers and washing clothes, bedding, and towels at least once a week [1].
+- Use hot water to wash the laundry, and dry it using the hot cycle of the dryer [1].
+- Some people may also need a lice-killing medicine [1].
+----------------------------------------------------------------------
+#62 [answer] gold=Safe Opioid Use
+Q: What should I discuss with my doctor before taking opioids for pain?
+A: You should discuss whether there are other medicines or therapies that might treat your pain [2], the risks and benefits of taking opioids [2], your medical history and if you or anyone in your family has a history of substance misuse, a drug addiction, or alcohol use disorder (AUD) [2], any other medicines and supplements you are taking [2], and if you are pregnant or planning to become pregnant [2].
+----------------------------------------------------------------------
+#63 [refusal] gold=Healthy Aging
+Q: What are some key tips for maintaining a healthy diet as you age?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#64 [answer] gold=Bullying and Cyberbullying
+Q: What are the different types of bullying?
+A: - Physical bullying involves hurting a person's body or belongings [2].
+- Social bullying (also called relational bullying) hurts someone's reputation or relationships [2].
+- Verbal bullying is saying or writing mean things, including name-calling, taunting, and threatening [2].
+----------------------------------------------------------------------
+#65 [answer] gold=Bacterial Infections
+Q: How are bacterial infections treated?
+A: Bacterial infections are treated with antibiotics [1]. Follow the directions carefully when taking antibiotics [1].
+----------------------------------------------------------------------
+#66 [answer] gold=Delirium
+Q: What are the treatments for delirium?
+A: - Treatment of delirium focuses on the causes and symptoms of delirium [1].
+- The first step is to identify the cause [1].
+----------------------------------------------------------------------
+#67 [answer] gold=Stomach Cancer
+Q: What are the risk factors for developing stomach cancer?
+A: Your risk of getting stomach cancer is higher if you:
+- Have had a Helicobacter pylori infection [1]
+- Have had stomach inflammation [1]
+- Are a man [1]
+- Eat lots of salted, smoked, or pickled foods [1]
+- Smoke cigarettes [1]
+- Have a family history of stomach cancer [1]
+----------------------------------------------------------------------
+#68 [answer] gold=Cervical Cancer
+Q: At what age is it best to get the HPV vaccination to prevent cervical cancer?
+A: The best age to get the HPV vaccination to prevent cervical cancer is between ages 9 and 12 [2].
+----------------------------------------------------------------------
+#69 [answer] gold=Carcinoid Tumors
+Q: What are some common symptoms of carcinoid syndrome?
+A: - Carcinoid syndrome causes flushing of the face and upper chest [1].
+- Carcinoid syndrome causes diarrhea [1].
+- Carcinoid syndrome causes trouble breathing [1].
+----------------------------------------------------------------------
+#70 [answer] gold=Sexual Problems in Women
+Q: What are some common causes of sexual problems in women?
+A: Some common causes of sexual problems in women include physical conditions like diabetes, heart disease, nerve disorders, or hormone problems [2]. Psychological causes may involve work-related stress, anxiety, depression, or concerns about marriage or relationship problems [2]. Past sexual trauma can also lead to sexual problems [2].
+----------------------------------------------------------------------
+#71 [answer] gold=Hemorrhoids
+Q: How can I treat hemorrhoids at home?
+A: You can most often treat your hemorrhoids at home by:
+- Eating foods that are high in fiber [2].
+- Taking a stool softener or a fiber supplement [2].
+- Drinking enough fluids every day [2].
+- Not straining during bowel movements [2].
+- Not sitting on the toilet for long periods of time [2].
+- Taking over-the-counter pain relievers [2].
+- Taking warm baths several times a day to help relieve pain [2].
+----------------------------------------------------------------------
+#72 [answer] gold=Cleft Lip and Palate
+Q: What are some common problems children with cleft lip or cleft palate face?
+A: Children with cleft lip or cleft palate often face problems with feeding and talking [1]. They might also have ear infections, hearing loss, and problems with their teeth [1].
+----------------------------------------------------------------------
+#73 [answer] gold=Traumatic Brain Injury
+Q: What are the main causes of traumatic brain injury?
+A: The main causes of traumatic brain injury (TBI) include:
+- Falls [1]
+- Motor vehicle crashes [1]
+- Sports injuries [1]
+- Being struck by an object [1]
+- Child abuse [1]
+- Blast injuries due to explosions [1]
+----------------------------------------------------------------------
+#74 [answer] gold=Flu
+Q: What causes the flu?
+A: The flu is caused by flu viruses that spread from person to person [1].
+----------------------------------------------------------------------
+#75 [refusal] gold=Endometriosis
+Q: What are the main symptoms of endometriosis?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#76 [answer] gold=Fainting
+Q: What are the common signs and symptoms of someone about to faint?
+A: Someone about to faint may feel dizzy, lightheaded, or nauseous [2]. Their field of vision might "white out" or "black out" [2]. Their skin could feel cold and clammy [2]. They may lose muscle control and fall down [2].
+----------------------------------------------------------------------
+#77 [answer] gold=Sexually Transmitted Infections
+Q: What causes sexually transmitted infections (STIs)?
+A: Sexually transmitted infections (STIs) are caused by bacteria, viruses, and parasites [2].
+----------------------------------------------------------------------
+#78 [answer] gold=Sleep Disorders
+Q: What are some common causes of sleep disorders?
+A: Some common causes of sleep disorders include:
+- Other health conditions, such as heart disease, lung disease, nerve disorders, or pain [2].
+- Mental illnesses, including depression and anxiety [2].
+- Genetics [2].
+- Medicines [2].
+- Irregular schedules, such as working the night shift [2].
+- Using caffeine or alcohol [2].
+----------------------------------------------------------------------
+#79 [refusal] gold=Attention Deficit Hyperactivity Disorder
+Q: How is ADHD diagnosed?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#80 [answer] gold=Cat Scratch Disease
+Q: How can I prevent cat scratch disease?
+A: To prevent cat scratch disease, avoid rough play with cats that could lead to scratches or bites [1]. If you do get a scratch or bite, wash it well with soap and water [1]. If the bite or scratch gets infected or if you have symptoms of CSD, call your doctor [1].
+----------------------------------------------------------------------
+#81 [refusal] gold=Brain Malformations
+Q: What causes brain malformations in babies?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#82 [answer] gold=Diarrhea
+Q: What are the most common causes of diarrhea?
+A: The most common causes of diarrhea include:
+- Bacteria from contaminated food or water [2]
+- Viruses such as the flu, norovirus, or rotavirus [2]
+- Parasites, which are tiny organisms found in contaminated food or water [2]
+- Medicines such as antibiotics, cancer drugs, and antacids that contain magnesium [2]
+- Food intolerances and sensitivities, which are problems digesting certain ingredients or foods [2]
+----------------------------------------------------------------------
+#83 [answer] gold=Vitamin C
+Q: What foods are good sources of vitamin C?
+A: Good sources of vitamin C include citrus, red and green peppers, tomatoes, broccoli, and greens [2].
+----------------------------------------------------------------------
+#84 [answer] gold=Weight Control
+Q: How can I maintain my weight loss once I reach it?
+A: To maintain your weight loss, check your weight regularly [2]. Keeping a healthy balance of food and activity that works for you is key [2]. If you have a setback, don't be discouraged; simply refocus on your healthy habits and keep going [2].
+----------------------------------------------------------------------
+#85 [answer] gold=Respiratory Syncytial Virus Infections
+Q: Who should get the monthly medicine for RSV if they are at high risk?
+A: The monthly medicine for RSV should be given to children under 24 months of age who are at high risk for severe RSV illness [2].
+----------------------------------------------------------------------
+#86 [answer] gold=Diverticulosis and Diverticulitis
+Q: Who is more likely to develop diverticulosis and diverticulitis?
+A: Those who are more likely to develop diverticulosis and diverticulitis are those with [1]: lifestyles that include diets low in fiber and high in red meat, lack of physical activity, taking certain medicines, having obesity, smoking, and possibly having changes in the microbiome in the intestines.
+----------------------------------------------------------------------
+#87 [refusal] gold=Stroke Rehabilitation
+Q: Where does stroke rehabilitation usually begin?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#88 [answer] gold=Prediabetes
+Q: Can lifestyle changes help prevent prediabetes from turning into type 2 diabetes?
+A: Lifestyle changes can help prevent prediabetes from turning into type 2 diabetes [1].
+----------------------------------------------------------------------
+#89 [answer] gold=Mobility Aids
+Q: How do I choose the right mobility aid for me?
+A: - You should be fitted for some mobility aids such as crutches, canes, and walkers [1].
+- Mobility aids may also benefit people with certain health conditions or older adults [1].
+- Your health care provider or a physical therapist may help you choose a mobility aid [1].
+- Mobility aids take time and research to choose [1].
+----------------------------------------------------------------------
+#90 [answer] gold=Children's Health
+Q: What are some signs that I should take my school-age child to the doctor?
+A: - Significant weight gain or loss [2].
+- Sleep problems or change in behavior [2].
+- Fever higher than 102 [2].
+- Rashes or skin infections [2].
+- Frequent sore throats [2].
+- Breathing problems [2].
+----------------------------------------------------------------------
+#91 [answer] gold=Sodium
+Q: How much sodium should most adults eat per day according to the Dietary Guidelines?
+A: Most adults should eat less than 2.3 grams per day according to the Dietary Guidelines [2].
+----------------------------------------------------------------------
+#92 [refusal] gold=Tornadoes
+Q: What are the most important steps to take to protect myself during a tornado?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#93 [answer] gold=Sexually Transmitted Infections
+Q: What are the common symptoms of sexually transmitted infections (STIs)?
+A: Common symptoms of sexually transmitted infections (STIs) include unusual discharge from the penis or vagina [1], sores or warts on the genital area [1], painful or frequent urination [1], itching and redness in the genital area [1], blisters or sores in or around the mouth [1], abnormal vaginal odor [1], anal itching, soreness, or bleeding [1], abdominal (belly) pain [1], and fever [1].
+----------------------------------------------------------------------
+#94 [answer] gold=Bile Duct Cancer
+Q: What are the symptoms of bile duct cancer?
+A: Symptoms of bile duct cancer include jaundice [2], itchy skin [2], fever [2], and abdominal pain [2].
+----------------------------------------------------------------------
+#95 [answer] gold=Acute Flaccid Myelitis
+Q: What are the treatments for acute flaccid myelitis (AFM)?
+A: There is no specific treatment for AFM [2]. A neurologist may recommend treatments for specific symptoms, such as physical and/or occupational therapy to help with arm or leg weakness [2].
+----------------------------------------------------------------------
+#96 [answer] gold=Urinary Incontinence
+Q: What are the different types of urinary incontinence and what causes them?
+A: - Urge incontinence is most common in older people [2].
+- It can be a sign of a urinary tract infection (UTI) or happen in neurological conditions like multiple sclerosis and spinal cord injuries [2].
+- Overflow incontinence occurs when your bladder doesn't empty all the way, causing too much urine to stay in your bladder [2].
+- Functional incontinence happens when physical or mental disabilities, trouble speaking, or other problems prevent you from reaching the toilet in time [2].
+- Mixed incontinence is a combination of stress and urge incontinence [2].
+- Transient incontinence is caused by temporary situations such as an infection or new medicine [2].
+----------------------------------------------------------------------
+#97 [answer] gold=Congenital Heart Defects
+Q: What problems can congenital heart defects cause beyond heart issues?
+A: Children with congenital heart defects are more likely to have problems or delays in mental, and emotional growth, and behavior, such as speech and language problems [1]. They may also develop other health conditions including endocarditis - an infection of the lining of the heart and valves [1].
+----------------------------------------------------------------------
+#98 [refusal] gold=Alcohol
+Q: What are the guidelines for moderate drinking in the United States?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#99 [answer] gold=Pregnancy and Substance Use
+Q: What should I do if I'm pregnant and using opioids or other drugs?
+A: If you are pregnant and using opioids or other drugs, contact your provider [1]. Together, you and your provider can find the right treatment to help you quit [1]. Do not stop taking opioids suddenly, as this can be dangerous to you and the baby [1].
+----------------------------------------------------------------------
+#100 [answer] gold=Panic Disorder
+Q: What are the common treatments for panic disorder?
+A: - Treatment for panic disorder usually includes one or more of the following [1]:
+- Talk therapy, also called psychotherapy or counseling, which can help you understand your feelings [1].
+- It may include cognitive-behavioral therapy (CBT), a type of talk therapy that helps you change your negative thoughts and how you react to things that cause you to feel anxiety [1].
+- Medicines, including:
+- Antidepressants, such as selective serotonin reuptake inhibitors (SSRIs) and serotonin-norepinephrine reuptake inhibitors (SNRIs) [1].
+- Anti-anxiety medicines [1].
+- Your provider may also suggest that you follow a healthy lifestyle, which may help with panic disorder [1].
+- Joining a support group may also be helpful [1].
+----------------------------------------------------------------------
+#101 [answer] gold=Prostate Diseases
+Q: What are the main symptoms of prostate diseases?
+A: The main symptoms of prostate diseases include:
+- Needing to urinate a lot [2].
+- Needing to rush to the bathroom, but not being able to urinate or only going a little [2].
+- Leaking or dribbling urine [2].
+- Having a weak urine stream [2].
+- Any problems, starting or controlling urine flow [2].
+- Waking up often to urinate [2].
+- Not being able to urinate at all [2], which is a medical emergency [2].
+----------------------------------------------------------------------
+#102 [answer] gold=Eating Disorders
+Q: What types of treatments are typically used for eating disorders?
+A: - Treatment plans for eating disorders are tailored to individual needs [1].
+- They may include individual, group, and/or family psychotherapy [1].
+- Individual therapy may involve cognitive behavioral approaches [1].
+- Medicines such as antidepressants, antipsychotics, or mood stabilizers may help treat some eating disorders [1].
+- Medical care and monitoring, including care for complications, is also part of the treatment plan [1].
+- Nutrition counseling is provided to help you eat healthy to reach and maintain a healthy weight [1].
+----------------------------------------------------------------------
+#103 [answer] gold=Breast Cancer
+Q: What are the main types of breast cancer?
+A: - Breast cancer is a cancer that starts in breast tissue [1].
+- The types of breast cancer are based on which breast cells turn into cancer [1].
+- The types include: Ductal carcinoma, which begins in the cells of the ducts [1], and Lobular carcinoma, which begins in the lobules [1].
+----------------------------------------------------------------------
+#104 [answer] gold=Prostate Cancer Screening
+Q: What are the possible harms of a prostate biopsy during cancer screening?
+A: The possible harms of a prostate biopsy include: Fever [2], Pain [2], Blood in semen [2], Urinary tract infection [2], Having prostate cancer treatment that you may not have needed [2].
+----------------------------------------------------------------------
+#105 [refusal] gold=Air Pollution
+Q: What are some common sources of air pollution?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#106 [answer] gold=Head Lice
+Q: How can I prevent head lice from spreading to others?
+A: To prevent head lice from spreading to others, you should:
+- Wash your clothes, bedding, and towels with hot water and dry them using the hot cycle of the dryer [1].
+- Soak your combs and brushes in hot water for 5-10 minutes [1].
+- Vacuum the floor and furniture, particularly where you sat or lay [1].
+- Seal items that cannot be washed in a plastic bag for two weeks [1].
+- Teach children to avoid head-to-head contact during play and other activities [1].
+----------------------------------------------------------------------
+#107 [refusal] gold=Sinusitis
+Q: What are the main causes of sinusitis?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#108 [refusal] gold=How to Lower Cholesterol with Diet
+Q: What are some good sources of omega-3 fatty acids?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#109 [answer] gold=Anesthesia
+Q: What are the different types of anesthesia and how do they work?
+A: - Local anesthesia numbs a small area like a tooth or a cut that needs stitches [2].
+- Regional anesthesia numbs a larger area, like an arm, a leg, or everything below the waist [2].
+- General anesthesia affects your whole body, making you feel like you are in a deep sleep [2].
+- Monitored sedation makes you relaxed or sleepy, allowing you to talk and not remember the procedure [2].
+----------------------------------------------------------------------
+#110 [answer] gold=Smoking
+Q: What are the health risks of secondhand smoke?
+A: - Secondhand smoke can cause heart disease and lung cancer [1].
+- Children exposed to secondhand smoke have a higher risk of ear infections, colds, pneumonia, bronchitis, and more severe asthma [1].
+- If a pregnant woman breathes secondhand smoke, she's more likely to have preterm labor and a baby with low birth weight [1].
+- Secondhand smoke is also bad for other people, causing many of the same problems as smokers do [1].
+----------------------------------------------------------------------
+#111 [answer] gold=Genital Warts
+Q: What are genital warts, and how are they caused?
+A: Genital warts are a sexually transmitted infection (STI) caused by the human papillomavirus (HPV) [2].
+----------------------------------------------------------------------
+#112 [answer] gold=Pulmonary Hypertension
+Q: What are the different types of pulmonary hypertension, and how are they categorized?
+A: - Pulmonary hypertension can be categorized into different types based on what caused the disease [1].
+- The different types include pulmonary arterial hypertension (PAH) [1].
+----------------------------------------------------------------------
+#113 [answer] gold=Long COVID
+Q: What are the treatments for long COVID?
+A: There is no specific treatment for long COVID [1].
+----------------------------------------------------------------------
+#114 [answer] gold=Tuberous Sclerosis
+Q: What are some common symptoms of tuberous sclerosis?
+A: - Skin problems, such as light patches and thickened skin [1].
+- Seizures [1].
+- Behavior problems [1].
+- Intellectual disabilities [1].
+- Kidney problems [1].
+----------------------------------------------------------------------
+#115 [answer] gold=Opioid Overdose
+Q: What are the signs of an opioid overdose?
+A: - The signs of an opioid overdose include very small pupils of the eyes [1].
+- The signs also include falling asleep or loss of consciousness [1].
+- Slow, shallow breathing [1].
+- Choking or gurgling sounds [1].
+- Vomiting [1].
+- Limp body [1].
+- Pale, blue, or cold skin [1].
+- Faint heartbeat [1].
+- Purple lips and fingernails [1].
+----------------------------------------------------------------------
+#116 [answer] gold=Legionnaires' Disease
+Q: What causes Legionnaires' disease and how do people usually get infected?
+A: Legionnaires' disease is caused by Legionella bacteria [1]. People usually get infected by breathing in mist or small drops of water that contain the bacteria [1]. This mist can come from hot tubs, showers, or large building air conditioning units [1].
+----------------------------------------------------------------------
+#117 [answer] gold=Atrial Fibrillation
+Q: How is atrial fibrillation (AFib) diagnosed?
+A: To find out if you have AFib, your provider:
+- Will ask about your medical history, including your symptoms, lifestyle, and any other health conditions you may have [1].
+- Will ask about your family history, to find out if you have relatives who have or had AFib [1].
+- Will do a physical exam [1].
+- May order blood tests [1].
+- Will likely order heart tests, such as an electrocardiogram (also called an EKG or ECG) and echocardiogram [1].
+- May ask you to wear a heart monitor device that records your heart's electrical activity [1].
+----------------------------------------------------------------------
+#118 [answer] gold=Postpartum Care
+Q: What physical changes can I expect after having a baby?
+A: - After having a baby, you may experience spotting or bleeding, like a menstrual period, off and on for up to six weeks [1].
+- You might also have swelling in your legs and feet, feel constipated, have menstrual-like cramping [1].
+- Your breasts might feel full, tender, or uncomfortable, and you can have milk leaking from your nipples [1].
+- You may find that all you can do is eat, sleep, and care for your baby [1].
+----------------------------------------------------------------------
+#119 [answer] gold=Child Behavior Disorders
+Q: What are some warning signs of behavior disorders in children?
+A: Warning signs of behavior disorders in children include: harming or threatening themselves, other people or pets [2]; damaging or destroying property [2]; lying or stealing [2]; not doing well in school, skipping school [2]; early smoking, drinking or drug use [2]; early sexual activity [2]; frequent tantrums and arguments [2]; consistent hostility toward authority figures [2].
+----------------------------------------------------------------------
+#120 [answer] gold=Ulcerative Colitis
+Q: What are the most common symptoms of ulcerative colitis?
+A: - Pain in the abdomen [2].
+- Blood or pus in diarrhea [2].
+- Anemia [2].
+- Severe tiredness [2].
+- Weight loss [2].
+- Loss of appetite [2].
+- Bleeding from the rectum [2].
+- Sores on the skin [2].
+- Joint pain [2].
+- Growth failure in children [2].
+----------------------------------------------------------------------
+#121 [answer] gold=Fibromyalgia
+Q: What are some ways to manage fibromyalgia symptoms besides taking pain relievers?
+A: - Lifestyle changes [1].
+- Getting enough sleep [1].
+- Getting regular physical activity [1].
+- Learning to manage stress [1].
+- Learning to pace yourself [1].
+- Talk therapy, such as cognitive behavioral therapy (CBT) [1].
+- Complementary therapies like mindfulness meditation [1], biofeedback [1].
+----------------------------------------------------------------------
+#122 [answer] gold=Hay Fever
+Q: What are the common symptoms of hay fever?
+A: - Sneezing, often with a runny or clogged nose [2].
+- Coughing and postnasal drip [2].
+- Itching eyes, nose and throat [2].
+- Red and watery eyes [2].
+- Dark circles under the eyes [2].
+----------------------------------------------------------------------
+#123 [refusal] gold=How to Prevent Diabetes
+Q: Can taking steps to quit smoking help prevent type 2 diabetes?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#124 [refusal] gold=Weight Control
+Q: What factors can affect weight gain besides just calorie intake?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#125 [answer] gold=Stuttering
+Q: What strategies can parents use to help a child who stutters?
+A: Parents can learn strategies to help their child practice speaking [1]. They should be calm and relaxed when their child is speaking [1]. If the child feels pressured, it can make it harder for them to talk [1].
+----------------------------------------------------------------------
+#126 [answer] gold=Cerebral Palsy
+Q: What are the different types of cerebral palsy?
+A: - Spastic cerebral palsy, which is the most common type [1].
+- Dyskinetic cerebral palsy [1].
+- Ataxic cerebral palsy [1].
+----------------------------------------------------------------------
+#127 [refusal] gold=Radiation Therapy
+Q: What are the common side effects of radiation therapy?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#128 [answer] gold=Blood Thinners
+Q: What are the most common side effects of blood thinners, and what should I do if I experience them?
+A: The most common side effect of blood thinners is bleeding [1]. If you experience any sign of serious bleeding, such as menstrual bleeding that is much heavier than normal, red or brown urine, bleeding from the gums or nose that does not stop quickly, or unusual bruising, call your provider immediately [1].
+----------------------------------------------------------------------
+#129 [answer] gold=Bone Density
+Q: What is the best way to measure bone health?
+A: The best way to measure your bone health is through a bone density scan [1].
+----------------------------------------------------------------------
+#130 [answer] gold=Hearing Problems in Children
+Q: At what age should babies have a hearing screening?
+A: Babies should have a hearing screening before they are a month old [2].
+----------------------------------------------------------------------
+#131 [answer] gold=Genetic Testing
+Q: How do I decide if I should get a genetic test?
+A: - The decision about whether to have genetic testing is complex [2].
+- In addition to discussing the test with your provider, you can meet with a genetic counselor [2].
+- Genetic counselors have specialized degrees and experience in genetics and counseling [2].
+- They can help you understand the tests and weigh the risks and benefits [2].
+- If you do take a test, they can explain the results and make sure that you have the support that you need [2].
+----------------------------------------------------------------------
+#132 [refusal] gold=Guillain-Barre Syndrome
+Q: What are the first symptoms of Guillain-Barre syndrome?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#133 [answer] gold=Tuberculosis
+Q: What happens if I don't take my TB medicine as prescribed?
+A: If you don't follow the directions for taking your medicine, the TB germs in your body could change and become antibiotic resistant [1].
+----------------------------------------------------------------------
+#134 [refusal] gold=Bladder Diseases
+Q: What are some common bladder conditions that people experience?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#135 [refusal] gold=Arm Injuries and Disorders
+Q: What are some common injuries that can happen to the arm?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#136 [refusal] gold=Vaccine Safety
+Q: How does the FDA ensure a vaccine is safe before it's approved?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#137 [answer] gold=Multiple Myeloma
+Q: What are some common symptoms of multiple myeloma?
+A: - Bone pain, often in the back or ribs [1].
+- Fractures (broken bones) [1].
+- Weakness or fatigue [1].
+- Weight loss [1].
+- Frequent infections and fevers [1].
+- Feeling very thirsty [1].
+- Frequent urination [1].
+----------------------------------------------------------------------
+#138 [answer] gold=Adenoids
+Q: What are some problems that enlarged adenoids can cause in children?
+A: - Enlarged adenoids can make it hard to breathe through the nose [1].
+- This may cause: a dry mouth, which can also lead to bad breath [1].
+- Cracked lips [1].
+----------------------------------------------------------------------
+#139 [refusal] gold=Cerebral Palsy
+Q: Can cerebral palsy be prevented?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#140 [answer] gold=MRSA
+Q: What are some ways to prevent community-associated MRSA infections?
+A: To prevent community-associated MRSA infections, practice good hygiene [1], keep cuts and scrapes clean and covered with a bandage [1], avoid contact with other people's wounds or bandages [1], avoid sharing personal items such as towels, washcloths, razors, or clothes [1], and wash soiled sheets, towels, and clothes in hot water with bleach and dry in a hot dryer [1]. If a wound appears to be infected, see a health care provider [1].
+----------------------------------------------------------------------
+#141 [refusal] gold=Rheumatoid Arthritis
+Q: How is rheumatoid arthritis typically diagnosed?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#142 [answer] gold=Cataract
+Q: What are some common symptoms of cataracts?
+A: Common symptoms of cataracts may include: blurry or cloudy vision [1], faded colors [1], glare from lights [1], halos around lights [1], and difficulty seeing well at night [1].
+----------------------------------------------------------------------
+#143 [refusal] gold=Endocarditis
+Q: Can endocarditis be prevented?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#144 [answer] gold=Health Risks of an Inactive Lifestyle
+Q: How can I be more active around the house?
+A: - You can increase the intensity of housework, gardening, and yard work [1].
+- While watching TV, you can lift hand weights, do gentle yoga stretches, or pedal an exercise bike [1].
+- You can also find home workout videos to do at home [1].
+----------------------------------------------------------------------
+#145 [refusal] gold=Wilson Disease
+Q: What are the most common foods to avoid when someone is diagnosed with Wilson disease?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#146 [answer] gold=Turner Syndrome
+Q: What causes Turner syndrome?
+A: Turner syndrome happens because of a problem with a chromosome [1].
+----------------------------------------------------------------------
+#147 [refusal] gold=Oxygen Therapy
+Q: What is hyperbaric oxygen therapy and how is it used?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#148 [answer] gold=Medicines and Children
+Q: What is important to remember when giving medicines to children?
+A: Giving a child the wrong dose or a medicine that is not for children can have serious side effects [1].
+----------------------------------------------------------------------
+#149 [refusal] gold=Aphasia
+Q: What are the common causes of aphasia?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#150 [answer] gold=Malaria
+Q: What are the most common symptoms of malaria?
+A: The most common symptoms of malaria include chills, flu-like symptoms, fever, vomiting, diarrhea, and jaundice [2].
+----------------------------------------------------------------------
+#151 [refusal] gold=Pneumonia
+Q: What are the different treatments for pneumonia?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#152 [answer] gold=Mpox
+Q: What are the main ways mpox spreads?
+A: - Mpox spreads in different ways [2]:
+- Through close, personal contact with someone who has the virus:
+- Through direct contact with their rash, scabs, or body fluids [2]
+- By breathing in the virus during prolonged, face-to-face contact [2]
+- During intimate physical contact such as kissing, cuddling, hugging, massage or sex [2]
+- During pregnancy, from the mother to the fetus [2]
+- From touching items (such as clothes, bedding, or towels) that were used by someone who has the virus [2]
+- From infected animals:
+- By being scratched or bitten by the animal [2]
+- By preparing or eating meat or using products from the animal [2]
+----------------------------------------------------------------------
+#153 [answer] gold=Progressive Supranuclear Palsy
+Q: What are the symptoms and causes of progressive supranuclear palsy?
+A: - Progressive supranuclear palsy (PSP) is a rare brain disease caused by damage to nerve cells in the brain [1].
+- Symptoms of PSP include a loss of balance while walking, speech problems, trouble swallowing, and blurring of vision and problems controlling eye movement [1].
+- The exact cause of PSP is unknown, but in rare cases, it can be due to a mutation in a certain gene [1].
+- Some other diseases also cause a buildup of tau in the brain, including Alzheimer's disease [1].
+----------------------------------------------------------------------
+#154 [answer] gold=Dwarfism
+Q: What are the most common types of dwarfism, and how common are they?
+A: The most common type of dwarfism is Achondroplasia [2]. It affects about 1 in 15,000 to 1 in 40,000 people [2].
+----------------------------------------------------------------------
+#155 [answer] gold=Urinary Incontinence
+Q: What are the different types of urinary incontinence and what causes each?
+A: - Stress incontinence happens when stress or pressure on your bladder causes you to leak urine [2].
+  - Causes include weak pelvic floor muscles and the bladder being out of its normal position [2].
+- Urge incontinence happens when you have a strong urge to urinate, and some urine leaks out before you can make it to the toilet [2].
+  - It is often related to an overactive bladder [2].
+  - It can also happen in some neurological conditions, such as multiple sclerosis and spinal cord injuries [2].
+----------------------------------------------------------------------
+#156 [answer] gold=Chronic Pain
+Q: What are the common symptoms of chronic pain?
+A: Common symptoms of chronic pain include fatigue [1], mood changes [1], and difficulty sleeping [1].
+----------------------------------------------------------------------
+#157 [refusal] gold=Spinal Cord Injuries
+Q: What are the common causes and immediate treatments for a spinal cord injury?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#158 [answer] gold=Leg Injuries and Disorders
+Q: What are some common issues that can affect my legs?
+A: Some common issues that can affect your legs include sprains and strains, joint dislocations, and fractures [2]. Leg problems can also arise from diseases such as knee osteoarthritis and problems in veins leading to varicose veins or deep vein thrombosis [2].
+----------------------------------------------------------------------
+#159 [refusal] gold=Attention Deficit Hyperactivity Disorder
+Q: What are some common symptoms of ADHD?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#160 [answer] gold=Kidney Stones
+Q: What are the signs that a kidney stone might need medical help?
+A: - Extreme pain in your back or side that will not go away [2].
+- Blood in your urine [2].
+- Fever and chills [2].
+- A burning feeling when you urinate [2].
+- Urine that smells bad or looks cloudy [2].
+----------------------------------------------------------------------
+#161 [answer] gold=Valley Fever
+Q: What are the main symptoms of Valley Fever, and how long do they typically last?
+A: - Valley Fever can cause flu-like symptoms [1].
+- These symptoms may include fever, cough, headache, rash, and muscle aches [1].
+- Most people get better within several weeks or months [1].
+----------------------------------------------------------------------
+#162 [refusal] gold=Colonoscopy
+Q: What steps are involved in a virtual colonoscopy?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#163 [answer] gold=Bile Duct Diseases
+Q: What are the main functions of bile in the digestive process?
+A: - Bile helps break down fat [1].
+- Bile also helps the liver get rid of toxins and wastes [1].
+----------------------------------------------------------------------
+#164 [answer] gold=Prostate Cancer
+Q: Can prostate cancer be prevented?
+A: Making healthy lifestyle changes may help to prevent some prostate cancers [1].
+----------------------------------------------------------------------
+#165 [answer] gold=Anal Disorders
+Q: What are some common anal disorders and their symptoms?
+A: Some common anal disorders include hemorrhoids, abscesses, fissures, anorectal fistula, anal itching, and cancer [1]. Symptoms can vary but may include bleeding, discharge, itching, pain, and swelling [1].
+----------------------------------------------------------------------
+#166 [refusal] gold=Attention Deficit Hyperactivity Disorder
+Q: What treatments are commonly used for ADHD?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#167 [answer] gold=Reflux in Infants
+Q: How are GERD and reflux diagnosed in infants?
+A: - Reflux and GERD in infants are diagnosed by reviewing symptoms and medical history [1].
+- If symptoms do not improve with changes in feeding or medicines, or if there are other health concerns, testing may be needed [1].
+- Common tests for GERD include an upper GI series and esophageal pH or impedance monitoring [1].
+- For an upper GI series, your baby drinks a chalky-tasting barium liquid, and x-rays track the barium through the esophagus and stomach [1].
+- For esophageal pH or impedance monitoring, a thin tube is placed through the nose into the stomach, and measures acid or liquid in the esophagus [1].
+----------------------------------------------------------------------
+#168 [answer] gold=Antibiotics
+Q: How should I use antibiotics to avoid antibiotic resistance?
+A: To avoid antibiotic resistance, you should follow the directions carefully [2], finish your medicine even if you feel better [2], and do not save your antibiotics for later [2], do not share them with others [2], and do not take antibiotics prescribed for someone else [2].
+----------------------------------------------------------------------
+#169 [answer] gold=Thymus Cancer
+Q: What are the symptoms of thymus cancer?
+A: - Thymus cancer can cause a cough that doesn't go away [2].
+- Thymus cancer can cause chest pain [2].
+- Thymus cancer can cause trouble breathing [2].
+----------------------------------------------------------------------
+#170 [answer] gold=Bullying and Cyberbullying
+Q: What are some examples of cyberbullying?
+A: Some examples of cyberbullying are:
+- Posting rumors on social media [1]
+- Sharing embarrassing pictures or videos online [1]
+- Sharing someone else's private information online (doxing) [1]
+- Making threats against someone online [1]
+- Creating fake accounts and posting information to embarrass someone [1]
+----------------------------------------------------------------------
+#171 [answer] gold=Teen Violence
+Q: What are some common types of violent behaviors that teens might engage in or witness?
+A: Some violent behaviors that teens might engage in or witness include bullying [2], fighting, including punching, kicking, slapping, or hitting [2], and use of weapons such as guns or knives [2].
+----------------------------------------------------------------------
+#172 [answer] gold=Atrial Fibrillation
+Q: What are the most common symptoms of atrial fibrillation?
+A: The most common symptom of atrial fibrillation (AFib) is extreme fatigue [2].
+----------------------------------------------------------------------
+#173 [answer] gold=Osteogenesis Imperfecta
+Q: What are the main symptoms and causes of osteogenesis imperfecta?
+A: - Osteogenesis imperfecta (OI) causes bones to fracture easily [2].
+- It can also cause weak muscles, brittle teeth, a curved spine, and hearing loss [2].
+- OI is caused by genes that don't work properly, affecting how you make collagen [2].
+----------------------------------------------------------------------
+#174 [answer] gold=Stroke Rehabilitation
+Q: Who might need stroke rehabilitation after a stroke?
+A: - Stroke rehabilitation is for people who have lost abilities needed for daily life [2].
+- It is recommended for anyone affected by stroke [2].
+- The goal is to help you become as independent as possible [2].
+- The types of disabilities a stroke can cause include paralysis or problems controlling movement, pain or other problems with senses, and problems using or understanding language [2].
+----------------------------------------------------------------------
+#175 [answer] gold=Testicular Cancer
+Q: What are the symptoms of testicular cancer?
+A: - A painless lump or swelling in either testicle [1].
+- A change in how the testicle feels [1].
+- A dull ache in the lower abdomen (belly) or the groin (the area where the thigh meets the abdomen) [1].
+- A sudden build-up of fluid in the scrotum [1].
+- Pain or discomfort in a testicle or in the scrotum [1].
+----------------------------------------------------------------------
+#176 [refusal] gold=Floods
+Q: What are some common causes of flooding?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#177 [answer] gold=Uterine Cancer
+Q: What are the most common treatments for uterine cancer?
+A: The most common treatment for uterine cancer is having a hysterectomy [2].
+----------------------------------------------------------------------
+#178 [answer] gold=Soft Tissue Sarcoma
+Q: What are soft tissue sarcomas, and what are some common symptoms they might cause?
+A: Soft tissue sarcomas are cancers of the soft tissues, such as muscles, tendons, fat, and blood vessels [1].
+
+Some common symptoms they might cause include:
+- A lump or swelling in the soft tissue [1]
+- Pressing on nerves or organs, causing pain or trouble breathing [1]
+----------------------------------------------------------------------
+#179 [answer] gold=Indigestion
+Q: What are the common causes of indigestion and when should I see a doctor?
+A: Indigestion is often caused by eating too much or too fast, eating high-fat foods, or being stressed [1]. You should see a doctor if indigestion lasts for more than two weeks or if you experience severe pain or other symptoms [1].
+----------------------------------------------------------------------
+#180 [refusal] gold=Hepatitis B
+Q: How is hepatitis B diagnosed and what are the treatments?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#181 [answer] gold=Health Problems in Pregnancy
+Q: Can I prevent health problems during pregnancy?
+A: You may be able to lower your risk of certain health problems by making healthy lifestyle changes before you get pregnant [2]. Some chronic conditions can be treated and controlled, while others aren't treatable and carry a higher risk than usual, even if the health problem is well-managed [2]. Share your symptoms with your provider for early detection and treatment of health problems [2].
+----------------------------------------------------------------------
+#182 [answer] gold=Metabolic Syndrome
+Q: What are the key risk factors for metabolic syndrome?
+A: - Key risk factors for metabolic syndrome include:
+- A large waistline, also called abdominal obesity or "having an apple shape" [2].
+- High triglyceride levels [2].
+- Low HDL cholesterol levels [2].
+- High blood pressure [2].
+- High fasting blood sugar [2].
+----------------------------------------------------------------------
+#183 [answer] gold=Earthquakes
+Q: What are some ways to protect myself during an earthquake?
+A: You can protect yourself during an earthquake by having a disaster plan [1]. Being prepared can help reduce fear, anxiety, and losses [1].
+----------------------------------------------------------------------
+#184 [refusal] gold=Lewy Body Dementia
+Q: How can therapy and support groups help someone with LBD?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#185 [answer] gold=Hepatitis
+Q: What are some treatments for hepatitis, and how can it be prevented?
+A: - Treatment for hepatitis depends on the type and whether it is acute or chronic [2].
+- Acute viral hepatitis often resolves on its own with rest and fluids [2].
+- For chronic hepatitis, there are different medicines to treat the different types [2].
+- Possible other treatments may include surgery and other medical procedures [2].
+- People who have alcoholic hepatitis need to stop drinking alcohol [2].
+- For hepatitis A and B, there are vaccines to prevent it [2].
+- Autoimmune hepatitis cannot be prevented [2].
+----------------------------------------------------------------------
+#186 [refusal] gold=Chronic Bronchitis
+Q: What are the main steps to treat chronic bronchitis?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#187 [answer] gold=Pain
+Q: How long does pain have to last for it to be considered chronic?
+A: Pain is considered chronic if it lasts for longer than three months or the time in which you should have healed [1].
+----------------------------------------------------------------------
+#188 [refusal] gold=Colonoscopy
+Q: What happens after a colonoscopy, virtual colonoscopy, or flexible sigmoidoscopy?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#189 [answer] gold=Vision Impairment and Blindness
+Q: What are the leading causes of vision impairment in the United States?
+A: The leading causes of vision impairment in the United States are age-related eye diseases such as macular degeneration, cataracts, and glaucoma [1].
+----------------------------------------------------------------------
+#190 [answer] gold=Miscarriage
+Q: What are the common causes of a miscarriage?
+A: Miscarriages can happen in any pregnancy [1]. They are often linked to genetic problems with the fetus, such as an extra or missing chromosome [1]. Other possible factors that may increase the chance of a miscarriage include problems with the uterus or cervix, chronic diseases like polycystic ovary syndrome, and certain health conditions [1].
+----------------------------------------------------------------------
+#191 [answer] gold=Biopsy
+Q: What are the different types of biopsies and how are they performed?
+A: - Different types of biopsies include needle biopsy and surgery [1].
+- Needle biopsy uses a needle to remove tissue from the body [1].
+- Surgery for biopsy may be required for some types [1].
+----------------------------------------------------------------------
+#192 [refusal] gold=Polycystic Ovary Syndrome
+Q: How is polycystic ovary syndrome (PCOS) diagnosed?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#193 [answer] gold=Celiac Disease
+Q: What is celiac disease and how does it affect the body?
+A: Celiac disease is a chronic digestive and immune disorder triggered by eating foods containing gluten [1]. It damages the small intestine, preventing the absorption of vitamins, minerals, and other nutrients from food [1]. This can lead to malnutrition and other serious health problems [1].
+----------------------------------------------------------------------
+#194 [answer] gold=Multiple Sclerosis
+Q: How is multiple sclerosis diagnosed?
+A: - Multiple Sclerosis is diagnosed using several tools, including a review of your health history and symptoms [2].
+- It also involves a physical exam and neurological exam, an MRI scan to look for damage in the brain and spinal cord [2].
+- Blood tests are used to rule out other conditions [2].
+- A lumbar puncture (spinal tap) is done to check fluid around the brain and spinal cord for signs of MS [2].
+----------------------------------------------------------------------
+#195 [answer] gold=Tsunamis
+Q: What are the main dangers of a tsunami and how can you protect yourself?
+A: - A tsunami can move hundreds of miles per hour in the open ocean [2].
+- Drowning is the most common cause of death related to a tsunami [2].
+- You should have a disaster plan [2].
+- Being prepared can help reduce fear, anxiety, and losses [2].
+- If you do experience a disaster, it is normal to feel stressed [2].
+- You may need help in finding ways to cope [2].
+----------------------------------------------------------------------
+#196 [answer] gold=Transient Ischemic Attack
+Q: What are the common symptoms of a TIA, and why should I seek medical help immediately?
+A: - Transient Ischemic Attack (TIA) symptoms include numbness or weakness, confusion, trouble seeing, difficulty walking, dizziness, and loss of balance or coordination [1].
+- Because TIA symptoms can be mistaken for other conditions like stroke, you should go to the hospital right away [1].
+----------------------------------------------------------------------
+#197 [refusal] gold=Autism Spectrum Disorder
+Q: What are some common signs of autism spectrum disorder in children?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#198 [answer] gold=Fractures
+Q: What are the common treatments for fractures?
+A: The common treatments for fractures include:
+- Wearing a cast or splint to keep the bone from moving while healing [1].
+- Depending on the type of fracture and affected bone, this may be for several weeks [1].
+- In some cases, surgery might be needed to stabilize the bone with plates, pins, or screws [1].
+----------------------------------------------------------------------
+#199 [answer] gold=Lipid Metabolism Disorders
+Q: What can happen if the body can't break down lipids properly?
+A: If the body can't break down lipids properly, it can lead to a harmful amount of lipids building up in the body [2]. This buildup can damage cells and tissues, especially in the brain, peripheral nervous system, liver, spleen, and bone marrow [2]. Over time, this can be very serious or even fatal [2].
+----------------------------------------------------------------------
+#200 [answer] gold=Whooping Cough
+Q: What are some ways to prevent the spread of whooping cough?
+A: - Wash your hands often with soap and water [1].
+- Use an alcohol-based hand rub if soap and water are not available [1].
+- Avoid touching your face with unwashed hands [1].
+- Clean and disinfect surfaces that you frequently touch, including toys [1].
+- Cover coughs and sneezes with a tissue or upper shirt sleeve, not hands [1].
+- Stay home when sick [1].
+- Avoid close contact with people who are sick [1].
+----------------------------------------------------------------------
+#201 [answer] gold=Tooth Disorders
+Q: What are the common causes and symptoms of tooth disorders, and how are they typically treated?
+A: Common causes of tooth disorders include not taking good care of your teeth or being born with the problem [1]. Symptoms can vary but often include abnormal tooth color or shape, tooth pain, and worn-down teeth [1]. Treatment for tooth disorders depends on the problem and may include fillings for cavities, root canals for infections, or tooth extractions for severe issues [1].
+----------------------------------------------------------------------
+#202 [answer] gold=Heart Valve Diseases
+Q: What are the symptoms of heart valve diseases?
+A: Heart valve diseases may cause symptoms such as shortness of breath [2], fatigue [2], swelling in feet, ankles, abdomen (belly), or neck veins [2], chest pain during physical activity [2], dizziness or fainting [2], and arrhythmia [2].
+----------------------------------------------------------------------
+#203 [refusal] gold=Menopause
+Q: What are some non-hormone treatments for menopause symptoms?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#204 [answer] gold=Mastectomy
+Q: What are the different types of mastectomies and how do they differ?
+A: - Mastectomies include Total (simple) mastectomy, which removes all breast tissue and nipple of the breast with cancer [1].
+- Other types may also remove nearby lymph nodes, which are part of your immune system [1].
+- The amount of breast tissue and lymph nodes removed depends on the stage of cancer, the size of the tumor, the size of the breast, and whether the lymph nodes are involved [1].
+----------------------------------------------------------------------
+#205 [answer] gold=Childhood Leukemia
+Q: What types of leukemia are more common in children and what causes them?
+A: - Acute lymphocytic leukemia (ALL) is the most common type of leukemia in children and the most common cancer in children [2].
+- Acute myeloid leukemia (AML) happens when bone marrow makes abnormal myeloblasts [2].
+- The cause of genetic changes leading to leukemia in children is unknown [2].
+----------------------------------------------------------------------
+#206 [refusal] gold=Obesity
+Q: How is obesity typically diagnosed?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#207 [refusal] gold=Tooth Decay
+Q: At what age should children get dental sealants on their back teeth?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#208 [answer] gold=Circumcision
+Q: What are the potential risks and complications of circumcision for newborns?
+A: The potential risks and complications of circumcision for newborns include:
+- A low risk of bleeding, infection, or scarring [2].
+- A very low risk of having too much or not enough skin cut off [2].
+- Pain [2].
+You can ask the health care provider to put a numbing medicine on your baby's penis to lessen the pain [2].
+----------------------------------------------------------------------
+#209 [answer] gold=Alcohol Use Disorder (AUD) Treatment
+Q: What are some types of behavioral therapies used to treat alcohol use disorder?
+A: - Cognitive-behavioral therapy (CBT) helps you identify the feelings and situations that can lead to heavy drinking [1].
+- Motivational enhancement therapy helps you build and strengthen the motivation to change your drinking behavior [1].
+----------------------------------------------------------------------
+#210 [refusal] gold=Hypoglycemia
+Q: What are the symptoms of low blood glucose?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#211 [refusal] gold=Pulmonary Embolism
+Q: Can I prevent pulmonary embolism with lifestyle changes and medication?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#212 [refusal] gold=Juvenile Arthritis
+Q: What are the common symptoms of juvenile arthritis and how can it be diagnosed and treated?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#213 [answer] gold=Coronary Artery Bypass Surgery
+Q: What are the risks associated with coronary artery bypass surgery?
+A: The risks associated with coronary artery bypass surgery include:
+- Arrhythmia [2]
+- Bleeding [2]
+- Heart attack [2]
+- Infection [2]
+- Kidney failure [2]
+- Stroke [2]
+----------------------------------------------------------------------
+#214 [answer] gold=Arthritis
+Q: What are the common symptoms of arthritis?
+A: - Common symptoms of arthritis include pain, redness, warmth, and joint inflammation [2].
+- Other symptoms could include fever, weight loss, breathing difficulties, or a rash [2].
+- Symptoms often get worse as you age [2].
+----------------------------------------------------------------------
+#215 [answer] gold=Baby Health Checkup
+Q: What should I do to prepare for my baby's health checkup?
+A: To prepare for your baby's health checkup, you can:
+- Make a list of issues and questions you want to discuss with the provider [2].
+- Be prepared to answer questions about your baby's behavior, eating, and sleeping habits [2].
+- Be ready to take notes at the visit [2].
+----------------------------------------------------------------------
+#216 [answer] gold=High Blood Pressure in Pregnancy
+Q: What are the potential complications of high blood pressure during pregnancy?
+A: High blood pressure in pregnancy can cause complications such as placental abruption [1], poor fetal growth [1], preterm birth [1], low birth weight [1], damage to organs like the kidneys, liver, and brain [1], and a higher risk of heart disease for the mother [1].
+----------------------------------------------------------------------
+#217 [answer] gold=Motor Vehicle Safety
+Q: What are some ways to stay safer on the road?
+A: - Make sure your vehicle is safe and in working order [1].
+- Use car seats for children [1].
+- Wear your seat belt [1].
+- Don't speed or drive aggressively [1].
+- Don't drive impaired [1].
+----------------------------------------------------------------------
+#218 [answer] gold=Bipolar Disorder
+Q: How can bipolar disorder be managed over the long term?
+A: Bipolar disorder is a lifelong illness [2]. Long-term, ongoing treatment can help manage symptoms and enable a healthy, successful life [2]. Lifestyle changes such as regular exercise, a consistent sleep schedule, and keeping a mood journal can also help with symptoms [2]. Light therapy may help with symptoms [2].
+----------------------------------------------------------------------
+#219 [refusal] gold=Stroke Rehabilitation
+Q: When should stroke rehabilitation begin after a stroke?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#220 [answer] gold=Guide to Good Posture
+Q: How can I improve my posture while sitting?
+A: To improve your posture while sitting, follow these tips:
+- Switch sitting positions often [2].
+- Take brief walks around your office or home [2].
+- Gently stretch your muscles every so often to help relieve muscle tension [2].
+- Don't cross your legs; keep your feet on the floor, with your ankles in front of your knees [2].
+- Make sure that your feet touch the floor, or if that's not possible, use a footrest [2].
+----------------------------------------------------------------------
+#221 [answer] gold=Falls
+Q: What are some common causes of falls in older adults?
+A: Some common causes of falls in older adults include:
+- Balance problems [2]
+- Some medicines, which can make you feel dizzy, confused, or slow [2]
+- Vision problems [2]
+- Alcohol, which can affect your balance and reflexes [2]
+- Muscle weakness, especially in your legs, which can make it harder for you to get up from a chair or keep your balance when walking on an uneven surface [2]
+- Certain illnesses, such as low blood pressure, diabetes, and neuropathy [2]
+- Slow reflexes, which make it hard to keep your balance or move out of the way of a hazard [2]
+- Tripping or slipping due to loss of footing or traction [2]
+----------------------------------------------------------------------
+#222 [answer] gold=Cataract
+Q: What causes cataracts in the eye?
+A: Cataracts are caused by the protein in the lens of your eye clumping together [2].
+----------------------------------------------------------------------
+#223 [answer] gold=Diabetes and Kidney Disease
+Q: How can kidney disease from diabetes be diagnosed and treated?
+A: Diabetes can cause kidney disease, which can be diagnosed through:
+- A creatinine urine test [2]
+- An estimated glomerular filtration rate (eGFR) blood test [2]
+
+Treatment for kidney disease from diabetes includes:
+- Taking diabetes medicines as prescribed [2]
+- Following an eating plan recommended by your provider [2]
+- Keeping blood glucose and blood pressure within target ranges [2]
+- Quitting smoking (if you smoke) [2]
+- Getting regular exercise [2]
+- Maintaining a healthy weight [2]
+Regular testing can find kidney disease early, when treatment may help slow it down [2]. If the kidney damage gets worse, people with kidney failure need dialysis or a kidney transplant to survive [2].
+----------------------------------------------------------------------
+#224 [answer] gold=Muscle Cramps
+Q: Who should I see a doctor about muscle cramps if they don't go away?
+A: You should contact your health care provider if the cramps are severe [2], happen frequently [2], don't get better with stretching and drinking enough fluids [2], last a long time [2], are accompanied by swelling, redness, or a feeling of warmth [2], or are accompanied by muscle weakness [2].
+----------------------------------------------------------------------
+#225 [answer] gold=Meningococcal Disease
+Q: What treatments are used for meningococcal disease?
+A: - Certain antibiotics can treat meningococcal disease [1].
+- People with serious disease may need additional treatments such as:
+  - Breathing support [1]
+  - Medicines to treat low blood pressure [1]
+  - Surgery to remove dead tissue [1]
+  - Wound care for parts of the body with damaged skin [1]
+- Some people with meningococcal disease will have long-term health problems and disabilities [1].
+----------------------------------------------------------------------
+#226 [answer] gold=Animal Bites
+Q: What should I do if an animal bites me?
+A: If an animal bites you, clean the wound with soap and water as soon as possible [2]. Get medical attention if necessary [2].
+----------------------------------------------------------------------
+#227 [answer] gold=Prenatal Testing
+Q: What does prenatal testing check for during pregnancy?
+A: Prenatal testing checks for various conditions including problems with your blood, signs of infections, and immunity to rubella and chickenpox [2].
+----------------------------------------------------------------------
+#228 [answer] gold=Heart Surgery
+Q: What are the different types of heart surgeries and devices used to treat heart conditions?
+A: - Heart surgery includes coronary artery bypass graft (CABG) [2].
+- Heart valve diseases are treated by repairing or replacing valves [2].
+- Arrhythmia is corrected with a pacemaker or an implantable cardioverter defibrillator (ICD) [2].
+- Heart failure is treated with an implantable cardioverter defibrillator (ICD), a biventricular pacemaker, or a ventricular assist device [2].
+----------------------------------------------------------------------
+#229 [refusal] gold=Intimate Partner Violence
+Q: How can I help someone who is experiencing intimate partner violence (IPV)?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#230 [refusal] gold=Tonsillitis
+Q: What is a tonsillectomy and when might my child need one?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#231 [refusal] gold=Prediabetes
+Q: How is prediabetes diagnosed?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#232 [refusal] gold=Lupus
+Q: How can I cope with the stress of living with lupus?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#233 [refusal] gold=Teen Depression
+Q: What are the common causes of depression in teenagers?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#234 [refusal] gold=Childbirth Problems
+Q: What are some common problems that can occur during childbirth that might affect the baby?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#235 [answer] gold=Rett Syndrome
+Q: What are some common symptoms of Rett syndrome?
+A: - Babies with Rett syndrome seem to grow and develop normally at first [1].
+- Between 3 months and 3 years of age, though, they stop developing and even lose some skills [1].
+- Symptoms include:
+- Loss of speech [1]
+- Loss of hand movements such as grasping [1]
+- Compulsive movements such as hand wringing [1]
+- Balance problems [1]
+- Breathing problems [1]
+- Behavior problems [1]
+- Learning problems or intellectual disability [1]
+----------------------------------------------------------------------
+#236 [refusal] gold=Acupuncture
+Q: How does acupuncture work to help with pain and nausea?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#237 [answer] gold=Tonsillitis
+Q: When should I take my child to the doctor for tonsillitis?
+A: You should call your health care provider if your child:
+- Has a sore throat for more than two days [2].
+- Has trouble or pain when swallowing [2].
+- Feels very sick or very weak [2].
+You should get emergency care right away if your child:
+- Has trouble breathing [2].
+- Starts drooling [2].
+- Has a lot of trouble swallowing [2].
+----------------------------------------------------------------------
+#238 [refusal] gold=Diabetes and Pregnancy
+Q: How do I know if I might have gestational diabetes?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#239 [refusal] gold=Fistulas
+Q: What are some common causes of fistulas?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#240 [answer] gold=Osteoarthritis
+Q: Who is more likely to develop osteoarthritis?
+A: People who are more likely to develop osteoarthritis include: aging [1], being overweight [1], having a past injury or surgery on a joint [1], doing a lot of activities that overuse the joint [1], and having a joint that doesn't line up correctly [1].
+----------------------------------------------------------------------
+#241 [answer] gold=Flu
+Q: What are the different ways to treat the flu?
+A: Most people with the flu recover on their own without medical care [1]. For those with mild cases, staying home and avoiding contact with others, except for medical care, is recommended [1].
+----------------------------------------------------------------------
+#242 [answer] gold=Diabetes Complications
+Q: What other health problems can people with diabetes face?
+A: People with diabetes can face health problems such as heart disease and stroke [2], kidney disease [2], nerve problems (diabetic neuropathy) [2], sexual and bladder problems [2], skin conditions [2], and infections [2].
+----------------------------------------------------------------------
+#243 [answer] gold=Cholesterol Levels: What You Need to Know
+Q: What are the different types of cholesterol, and what do they do in the body?
+A: - Cholesterol is a waxy, fat-like substance found in all cells in your body [2].
+- LDL cholesterol is often called "bad" cholesterol because it is the main source of cholesterol buildup and blockage in the arteries [2].
+- HDL cholesterol is often called "good" cholesterol because it helps remove cholesterol from your arteries [2].
+----------------------------------------------------------------------
+#244 [answer] gold=Breathing Problems
+Q: What are some common causes of shortness of breath?
+A: Some common causes of shortness of breath include:
+- Lung conditions such as asthma, emphysema, or pneumonia [2].
+- Problems with the trachea or bronchi [2].
+- Heart disease [2].
+- Anxiety and panic attacks [2].
+- Allergies [2].
+----------------------------------------------------------------------
+#245 [answer] gold=Heart Failure
+Q: What are some common symptoms of heart failure?
+A: - Feeling short of breath [2].
+- Fatigue or weakness even after rest [2].
+- Coughing [2].
+- Swelling and weight gain from fluid in your ankles, lower legs, or abdomen (belly) [2].
+- Difficulty sleeping when lying flat [2].
+- Nausea and loss of appetite [2].
+- Swelling in the veins of your neck [2].
+----------------------------------------------------------------------
+#246 [answer] gold=Heel Injuries and Disorders
+Q: What causes heel problems?
+A: Heel problems are often caused by:
+- Too much stress on the heel bone and surrounding tissues [2].
+- Injuries, such as those from walking, running, or jumping [2].
+- Wearing shoes that don't fit or aren't made well [2].
+- Being overweight [2].
+- Diseases like rheumatoid arthritis and gout [2].
+----------------------------------------------------------------------
+#247 [answer] gold=Temporomandibular Disorders
+Q: Who is more likely to develop a temporomandibular disorder (TMD)?
+A: Anyone can develop a TMD, but it is more common in women than in men [1].
+----------------------------------------------------------------------
+#248 [refusal] gold=Germs and Hygiene
+Q: How can I clean my hands properly if I don't have soap and water?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#249 [refusal] gold=Complex Regional Pain Syndrome
+Q: What are the symptoms of Complex Regional Pain Syndrome?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#250 [answer] gold=Steatotic Liver Disease
+Q: What are the treatments for steatotic liver disease?
+A: - The first step in treating steatotic liver disease (MASLD) is usually weight loss [1].
+- Weight loss can reduce fat in the liver, inflammation, and fibrosis [1].
+----------------------------------------------------------------------
+#251 [answer] gold=Burns
+Q: What are the three types of burns and what damages them the most?
+A: - First-degree burns damage only the outer layer of skin [1].
+- Second-degree burns damage the outer layer and the layer underneath [1].
+- Third-degree burns damage or destroy the deepest layer of skin and tissues underneath [1].
+----------------------------------------------------------------------
+#252 [answer] gold=Rheumatoid Arthritis
+Q: What are some ways to manage RA symptoms?
+A: - You can help manage your RA symptoms if you: [2]
+- Are physically active [2]
+- Keep a healthy weight [2]
+- Avoid injuries to your joints [2]
+- Avoid activities that have repetitive motions, like bending your knee over and over [2]
+- Stop smoking, or don't start [2]
+----------------------------------------------------------------------
+#253 [answer] gold=Heart Diseases
+Q: What are the possible treatments for heart disease?
+A: Possible treatments for heart disease may include heart-healthy lifestyle changes [2], medicines [2], procedures or surgeries [2], and cardiac rehabilitation [2].
+----------------------------------------------------------------------
+#254 [answer] gold=Scars
+Q: How do scars look and change over time?
+A: - Scars are often thicker, as well as pinker, redder, or shinier, than the rest of your skin [1].
+- Scars usually fade over time but never go away completely [1].
+----------------------------------------------------------------------
+#255 [refusal] gold=CT Scans
+Q: What should I expect after getting a CT scan?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#256 [answer] gold=Amyloidosis
+Q: What are the main types of amyloidosis and how do they differ?
+A: - Amyloidosis occurs when abnormal proteins called amyloids build up and form deposits [1].
+- There are three main types of amyloidosis:
+  - Primary - with no known cause [1]
+  - Secondary - caused by another disease, including some types of cancer [1]
+  - Familial - passed down through genes [1]
+----------------------------------------------------------------------
+#257 [answer] gold=Infertility
+Q: What are the common causes of infertility in women?
+A: Common causes in women include:
+- Failure to ovulate, often due to conditions like polycystic ovary syndrome (PCOS) [1].
+- Blocked or damaged fallopian tubes, often caused by past sexually transmitted infections (STIs), pelvic inflammatory disease, or abdominal (belly) surgery [1].
+- Conditions affecting the uterus (womb), such as fibroids or endometriosis [1].
+- Problems producing eggs, which may occur with aging [1].
+- Hormonal imbalances, such as having too much estrogen [1].
+----------------------------------------------------------------------
+#258 [answer] gold=Cervix Disorders
+Q: Who is more likely to develop cervix disorders?
+A: You are more likely to develop cervix disorders if:
+- You've had a previous cervical procedure or surgery [2].
+- You've had a sexually transmitted infection (STI) such as chlamydia or gonorrhea [2].
+- You used a latex condom or a feminine product such as a spermicide or douche that irritated the skin of your vagina [2].
+- You left something in your vagina too long, such as a diaphragm, tampon, or cervical cap, and it caused irritation [2].
+- You don't consistently use a condom when you have sex, or you have multiple sex partners [2].
+----------------------------------------------------------------------
+#259 [answer] gold=Cholesterol Levels: What You Need to Know
+Q: How can I lower my cholesterol?
+A: You can lower your cholesterol through heart-healthy lifestyle changes: They include a heart-healthy eating plan, weight management, and regular physical activity [1].
+----------------------------------------------------------------------
+#260 [answer] gold=Antibiotics
+Q: Why shouldn't I ask for antibiotics when I have a viral infection?
+A: - Don't ask your provider to prescribe an antibiotic for you [2].
+- Antibiotics do not work on viral infections [2].
+----------------------------------------------------------------------
+#261 [answer] gold=Gangrene
+Q: What are the symptoms of gangrene, and when should I seek medical help?
+A: - Skin symptoms of gangrene may include a blue or black color, pain, numbness, and sores that produce a foul-smelling discharge [1].
+- If gangrene is internal, you may run a fever and feel unwell, and the area may be swollen and painful [1].
+- Gangrene is a serious condition [1]. It needs immediate attention [1].
+----------------------------------------------------------------------
+#262 [refusal] gold=Hemophilia
+Q: Who is at risk for hemophilia?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#263 [refusal] gold=Drug Safety
+Q: What steps does the FDA take to ensure a drug is both safe and effective before it's approved for sale?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#264 [answer] gold=Winter Weather Emergencies
+Q: What are some safety precautions I should take during winter storms?
+A: - Prepare your home to keep out the cold with insulation, caulking, and weather stripping [2].
+- Learn how to keep pipes from freezing [2].
+- Gather supplies in case you need to stay home for several days without power [2].
+- Have a communication plan for your family [2].
+----------------------------------------------------------------------
+#265 [refusal] gold=Opioids and Opioid Use Disorder (OUD)
+Q: What is opioid use disorder (OUD)?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#266 [refusal] gold=Thyroid Cancer
+Q: What are the different types of thyroid cancer?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#267 [refusal] gold=Antidepressants
+Q: What types of conditions can antidepressants be used for besides depression?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#268 [answer] gold=Heart Health Tests
+Q: What is an ECG, and what does it show about the heart?
+A: - An electrocardiogram, also called an ECG or EKG, is a painless test that detects and records your heart's electrical activity [1].
+- It shows how fast your heart is beating and whether its rhythm is steady or irregular [1].
+----------------------------------------------------------------------
+#269 [answer] gold=Opioid Overdose
+Q: Who is most at risk for an opioid overdose?
+A: Anyone who takes an opioid can be at risk of an overdose [2]. You are at higher risk if you:
+- Take illegal opioids [2]
+- Take more opioid medicine than you are prescribed [2]
+- Combine opioids with other medicines and/or alcohol [2]
+----------------------------------------------------------------------
+#270 [refusal] gold=Vaccine Safety
+Q: How safe are vaccines, and what happens after getting one?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#271 [answer] gold=Sleep Disorders
+Q: What are the common symptoms of sleep disorders?
+A: Common symptoms of sleep disorders include regularly taking more than 30 minutes to fall asleep [1], waking up several times during the night and having trouble falling back to sleep, or waking up too early in the morning [1], feeling sleepy during the day, taking frequent naps, or falling asleep at the wrong times [1], snoring loudly, snorting, gasping, making choking sounds, or stopping breathing for short periods [1], and experiencing creeping or tingling sensations in the legs or arms that are relieved by moving or massaging them, especially in the evening and when trying to fall asleep [1].
+----------------------------------------------------------------------
+#272 [refusal] gold=Living with HIV
+Q: What are the steps I should take to live a healthier life with HIV?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#273 [refusal] gold=GERD
+Q: Can GERD be prevented?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#274 [refusal] gold=Cholesterol Levels: What You Need to Know
+Q: What factors can affect my cholesterol levels?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#275 [answer] gold=Lyme Disease
+Q: Who is more likely to get bitten by ticks that can cause Lyme disease?
+A: Most tick bites happen in the warmer months (April-September), when ticks are most active and people spend more time outdoors [2].
+----------------------------------------------------------------------
+#276 [answer] gold=Radiation Therapy
+Q: When is radiation therapy used for cancer treatment?
+A: Radiation therapy is used for many types of cancer [2]. It may be used at different times or for different reasons during your treatment [2]. Sometimes radiation is used with other treatments like surgery, chemotherapy, or immunotherapy [2].
+----------------------------------------------------------------------
+#277 [refusal] gold=Lupus
+Q: What types of doctors might I need if lupus affects different parts of my body?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#278 [answer] gold=Dementia
+Q: Can dementia be prevented, and if so, how?
+A: Yes, dementia can be prevented by living a healthy lifestyle [1]. Researchers have not found a proven way to prevent dementia, but a healthy lifestyle might influence some of your risk factors for dementia [1].
+----------------------------------------------------------------------
+#279 [answer] gold=Hip Injuries and Disorders
+Q: What are the common injuries and diseases that can affect the hips?
+A: Common injuries and diseases that can affect the hips include:
+- Hip dislocation [2]
+- Osteoarthritis [2]
+- Osteoporosis [2]
+- Hip dysplasia [2]
+----------------------------------------------------------------------
+#280 [answer] gold=VLDL Cholesterol
+Q: How does VLDL cholesterol differ from LDL cholesterol and what roles do they play in the body?
+A: VLDL cholesterol differs from LDL cholesterol in that VLDL mainly carries triglycerides to tissues, while LDL carries cholesterol [1]. Both contribute to plaque buildup in arteries, which narrows them and can lead to heart diseases [1]. LDL is sometimes called "bad" cholesterol because it can lead to plaque buildup, whereas VLDL is similar to LDL in this regard [1].
+----------------------------------------------------------------------
+#281 [answer] gold=Infant and Newborn Nutrition
+Q: At what age can babies start eating peanuts?
+A: Babies who are at high risk for peanut allergies should check with their health care provider before starting to eat peanuts [1].
+----------------------------------------------------------------------
+#282 [answer] gold=Heart Failure
+Q: What are the main treatments for heart failure?
+A: - Main treatments for heart failure include taking medicine [2].
+- Other treatments may involve eating less sodium and drinking less liquid to control fluid buildup [2].
+- Making lifestyle changes, such as quitting smoking, managing stress, and getting physical activity as recommended by your provider [2].
+- In some cases, heart surgery may be needed if you have a congenital heart defect or damage to your heart that can be fixed [2].
+----------------------------------------------------------------------
+#283 [answer] gold=Giant Cell Arteritis
+Q: What are the early symptoms of giant cell arteritis?
+A: - Headaches [2].
+- Pain and tenderness over the temples [2].
+- Double vision or visual loss, dizziness [2].
+- Problems with coordination and balance [2].
+- Pain in your jaw and tongue [2].
+----------------------------------------------------------------------
+#284 [answer] gold=Itching
+Q: What are some home remedies for itchiness?
+A: Some home remedies for itchiness include:
+- Applying cold compresses [1]
+- Using moisturizing lotions [1]
+- Taking lukewarm or oatmeal baths [1]
+- Using over-the-counter hydrocortisone cream or antihistamines [1]
+----------------------------------------------------------------------
+#285 [answer] gold=HIV
+Q: What are the treatments for HIV infection?
+A: - There is no cure for HIV infection, but it can be treated with medicines [1].
+- This is called antiretroviral therapy (ART) [1].
+- ART can make HIV infection a manageable chronic condition [1].
+- It also reduces the risk of spreading the virus to others [1].
+- Most people with HIV live long and healthy lives if they get ART as soon as possible and stay on it [1].
+- It's also important to take care of yourself [1].
+- Making sure that you have the support you need, living a healthy lifestyle, and getting regular medical care can help you enjoy a better quality of life [1].
+----------------------------------------------------------------------
+#286 [answer] gold=Leukemia
+Q: What are the different types of leukemia and how do they differ?
+A: - Leukemia can start in different types of blood cells [1].
+- These types include:
+- Lymphocytes, which are a type of white blood cell [1].
+- Myeloid cells, which are immature cells that develop into various blood cells [1].
+- The type of leukemia depends on which type of blood cell becomes cancerous and how quickly it grows [1].
+----------------------------------------------------------------------
+#287 [refusal] gold=Muscular Dystrophy
+Q: What are the different types of muscular dystrophy?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#288 [refusal] gold=Traumatic Brain Injury
+Q: What are the treatments for traumatic brain injury?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#289 [answer] gold=Cervical Cancer
+Q: What causes cervical cancer?
+A: Almost all cervical cancers are caused by a long-lasting infection with a virus called human papillomavirus (HPV) [1].
+----------------------------------------------------------------------
+#290 [answer] gold=Orthodontia
+Q: At what age do most people get braces for orthodontic treatment?
+A: Most people who receive orthodontic care are kids [1].
+----------------------------------------------------------------------
+#291 [answer] gold=Penis Disorders
+Q: What are some common penis problems and how can they affect a man?
+A: - Penis disorders include erectile dysfunction [2], priapism [2], Peyronie's disease [2], balanitis [2], and penile cancer [2].
+- Erectile dysfunction can affect a man's sexual function [2].
+- Priapism can cause pain and affect sexual function [2].
+- Peyronie's disease can cause bending of the penis during an erection [2].
+- Balanitis can cause inflammation of the skin covering the head of the penis [2].
+- Penile cancer is a rare form of cancer that can be highly curable when caught early [2].
+----------------------------------------------------------------------
+#292 [answer] gold=Cocaine
+Q: What are the treatments for cocaine use disorder?
+A: The treatments for cocaine use disorder are different types of behavioral therapies [1].
+----------------------------------------------------------------------
+#293 [answer] gold=Teen Depression
+Q: What are the common symptoms of depression in teens?
+A: - Sadness [1]
+- Feeling of emptiness [1]
+- Hopelessness [1]
+- Being angry, irritable, or frustrated, even at minor things [1]
+- Not caring about things you used to enjoy [1]
+- Changes in weight [1]
+- Changes in sleep [1]
+- Feeling restless or having trouble sitting still [1]
+----------------------------------------------------------------------
+#294 [refusal] gold=Heat Illness
+Q: What are the most common heat-related illnesses and their symptoms?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#295 [answer] gold=Carbohydrates
+Q: How many carbohydrates should I eat in a day?
+A: There is no one-size-fits-all amount of carbohydrates that people should eat [1]. On average, people should get 45 to 65% of their calories from carbohydrates every day [1].
+----------------------------------------------------------------------
+#296 [answer] gold=Blood Pressure Medicines
+Q: What types of blood pressure medicines are there and how do they work?
+A: There are two main types of blood pressure medicines:
+- Angiotensin-converting enzyme (ACE) inhibitors and angiotensin II receptor blockers (ARBs) keep blood vessels from narrowing and allow blood to flow with less pressure [2].
+- Beta blockers help the heart beat slower and with less force [2].
+----------------------------------------------------------------------
+#297 [answer] gold=Acute Lymphocytic Leukemia
+Q: What are the treatments used for acute lymphocytic leukemia (ALL)?
+A: The treatments for acute lymphocytic leukemia (ALL) include:
+- Chemotherapy [2]
+- Radiation therapy [2]
+- Chemotherapy with stem cell transplant [2]
+- Targeted therapy, which uses drugs or other substances that attack specific cancer cells with less harm to normal cells [2]
+----------------------------------------------------------------------
+#298 [answer] gold=Artificial Limbs
+Q: How do artificial limbs help people who have lost a limb?
+A: Artificial limbs, also called prosthesis, help people to perform daily activities such as walking, eating, or dressing [1].
+----------------------------------------------------------------------
+#299 [answer] gold=West Nile Virus
+Q: Who is at higher risk for developing serious illness from West Nile Virus?
+A: Anyone who is over age 60 [1].
+Anyone who has certain medical conditions, such as cancer, diabetes, high blood pressure, or kidney disease [1].
+Anyone who had an organ transplant [1].
+----------------------------------------------------------------------
+#300 [refusal] gold=Prostate Diseases
+Q: How are prostate diseases typically diagnosed by healthcare providers?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#301 [refusal] gold=Aortic Aneurysm
+Q: Who should be screened for an aortic aneurysm?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#302 [refusal] gold=Bone Density
+Q: What is bone density, and why is it important to keep it strong?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#303 [answer] gold=Hormones
+Q: What are hormones and how do they affect our body?
+A: Hormones are your body's chemical messengers [2]. They travel in your bloodstream to tissues or organs and work slowly over time to affect many different processes including growth and development, metabolism, sexual function, reproduction, and mood [2]. Hormones are made by special groups of cells called endocrine glands, which include the pituitary, pineal, thymus, thyroid, adrenal glands, and pancreas [2]. They are powerful and can cause big changes in cells or even your whole body [2]. Hormone levels can be measured through laboratory tests [2], and home pregnancy tests are similar as they test for pregnancy hormones in your urine [2].
+----------------------------------------------------------------------
+#304 [answer] gold=Statins
+Q: What are the risks and side effects of taking statins?
+A: - Statins usually don't cause side effects, but they may raise the risk of type 2 diabetes [2].
+- This mainly happens in people already at high risk of diabetes, such as those who are overweight or have obesity, prediabetes, or metabolic syndrome [2].
+- Another uncommon side effect is muscle damage [2].
+- In rare cases, this muscle damage can lead to muscle pain and kidney damage [2].
+----------------------------------------------------------------------
+#305 [answer] gold=Pancreatitis
+Q: What are the common symptoms of chronic pancreatitis?
+A: Common symptoms of chronic pancreatitis include nausea, vomiting, weight loss, and oily stools [1].
+----------------------------------------------------------------------
+#306 [answer] gold=Hepatitis
+Q: What are the main causes of hepatitis?
+A: The main causes of hepatitis are:
+- Viral hepatitis, caused by hepatitis viruses A, B, C, D, and E [2].
+- Alcoholic hepatitis, caused by heavy alcohol use [2].
+- Toxic hepatitis, caused by certain poisons, chemicals, medicines, or supplements [2].
+- Autoimmune hepatitis, where your body's immune system attacks your liver [2].
+----------------------------------------------------------------------
+#307 [answer] gold=Ergonomics
+Q: What are some ways ergonomic changes can improve my job safety and comfort?
+A: Ergonomic changes can improve job safety and comfort by:
+- Adjusting the position of your computer keyboard to prevent carpal tunnel syndrome [2].
+- Ensuring the height of your desk chair allows your feet to rest flat on the floor [2].
+- Learning the right way to lift heavy objects to prevent back injuries [2].
+- Using handle coatings or special gloves to reduce vibrations from power tools [2].
+- Making sure you have good posture for all activities, whether sitting, standing, or walking [2].
+----------------------------------------------------------------------
+#308 [answer] gold=Myasthenia Gravis
+Q: What are the common symptoms of myasthenia gravis?
+A: - Weakness of the eye muscles [1]
+- Drooping of one or both eyelids [1]
+- Blurred or double vision [1]
+- Changes in facial expressions [1]
+- Trouble swallowing [1]
+- Shortness of breath [1]
+- Speech problems [1]
+- Weakness in the arms, hands, fingers, legs, and neck [1]
+----------------------------------------------------------------------
+#309 [answer] gold=Hiatal Hernia
+Q: What causes a hiatal hernia and what are some common symptoms?
+A: - A hiatal hernia is caused by weakness in the surrounding muscles or an injury, or it may be present from birth [2].
+- Common symptoms of a hiatal hernia include heartburn, problems swallowing, a dry cough, bad breath, nausea and/or vomiting, breathing problems, and wearing away of teeth [2].
+----------------------------------------------------------------------
+#310 [answer] gold=Sleep Disorders
+Q: What are some treatments for sleep disorders?
+A: - Treatments for sleep disorders depend on which disorder you have [2].
+- They may include:
+- Practicing good sleep habits and other lifestyle changes, such as eating a healthy diet and getting regular exercise [2].
+- Reducing anxiety about sleep with cognitive behavioral therapy or relaxation techniques [2].
+- Using a CPAP (continuous positive airway pressure) machine for sleep apnea [2].
+- Using bright light therapy (in the morning) [2].
+- Taking sleep aid medicines, or natural products such as melatonin [2].
+- Always check with your provider before taking any medicine or supplement [2].
+----------------------------------------------------------------------
+#311 [refusal] gold=Pelvic Inflammatory Disease
+Q: Can using condoms and getting tested for STIs help prevent pelvic inflammatory disease?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#312 [answer] gold=Anal Cancer
+Q: What are the treatments for anal cancer?
+A: The treatments for anal cancer include radiation therapy, chemotherapy, and surgery [1].
+----------------------------------------------------------------------
+#313 [refusal] gold=Tinnitus
+Q: What are some common sounds that people hear with tinnitus?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#314 [answer] gold=Sun Exposure
+Q: What are some signs of skin damage caused by UV rays?
+A: UV rays can cause skin damage during any season or at any temperature [2].
+UV rays can cause skin damage to appear as sunburns, suntans, wrinkles, skin spots, and skin cancer [2].
+Changes in the size, shape, color, or feel of birthmarks, moles, and spots are signs of skin cancer [2].
+----------------------------------------------------------------------
+#315 [answer] gold=Teenage Pregnancy
+Q: What are the risks to both a pregnant teen and their baby?
+A: - Risks to a pregnant teen include pregnancy-related high blood pressure and its complications [2].
+- Risks for the baby include premature birth and a low birth weight [2].
+----------------------------------------------------------------------
+#316 [answer] gold=Infections and Pregnancy
+Q: What are some infections that can be harmful during pregnancy and what are their possible effects on a fetus?
+A: Some infections that can be harmful during pregnancy include:
+- Bacterial vaginosis (BV) [1]
+- Group B strep (GBS) [1]
+- Cytomegalovirus [1]
+- Hepatitis [1]
+- Sexually transmitted infections (STIs) [1]
+- Toxoplasmosis [1]
+- Urinary tract infections [1]
+- Yeast infections [1]
+- Zika virus [1]
+
+Possible effects on a fetus include:
+- Preterm birth [1]
+- Low birth weight [1]
+- Serious illness [1]
+- Birth defects [1]
+- Lifelong disabilities such as hearing loss or learning problems [1]
+----------------------------------------------------------------------
+#317 [answer] gold=Organ Donation
+Q: At what age do you need a parent's permission to become an organ donor?
+A: You need a parent's permission to become an organ donor if you are under age 18 [1].
+----------------------------------------------------------------------
+#318 [answer] gold=Hemorrhoids
+Q: What are hemorrhoids and what causes them?
+A: Hemorrhoids are swollen, inflamed veins around your anus or the lower part of your rectum [2]. They happen when there is too much pressure on the veins around the anus [2]. This can be caused by straining during bowel movements, sitting on the toilet for long periods, chronic constipation or diarrhea, a low-fiber diet, weakening of the supporting tissues in your anus and rectum, aging, pregnancy, and frequently lifting heavy objects [2].
+----------------------------------------------------------------------
+#319 [answer] gold=Arrhythmia
+Q: Can arrhythmias be prevented?
+A: To help prevent an arrhythmia, your provider may suggest that you make heart-healthy lifestyle changes and treat health conditions that may cause arrhythmias [1].
+----------------------------------------------------------------------
+#320 [answer] gold=Breast Diseases
+Q: What are the symptoms of different types of breast diseases?
+A: - Blocked milk ducts can cause a lump or firm feeling in the breast or under the arm [1].
+- Milk production when not breastfeeding can lead to a change in the size or shape of the breast [1].
+- Benign breast diseases may not have any symptoms [1].
+- They could include a lump or firm feeling, a change in the size or shape of the breast, nipple discharge, skin changes such as itching, redness, or dimpling, or pain in the breasts [1].
+- Some symptoms may be warning signs of breast cancer [1].
+----------------------------------------------------------------------
+#321 [answer] gold=Pressure Sores
+Q: How can I prevent pressure sores from forming on my skin?
+A: - Keep skin clean and dry [1].
+- Change position every two hours [1].
+- Use pillows and products that relieve pressure [1].
+----------------------------------------------------------------------
+#322 [answer] gold=Iron
+Q: What are the dangers of taking too much iron?
+A: Taking too much iron can cause several health issues:
+- Symptoms like constipation, nausea, vomiting, abdominal pain, and diarrhea [2].
+- Higher iron levels can lead to ulcers [2].
+- Extremely high levels can cause organ damage, coma, and death [2].
+- Hemochromatosis, a disease, can cause too much iron to build up in the body [2].
+- It is usually treated by removing blood (and iron) from your body on a regular basis [2].
+----------------------------------------------------------------------
+#323 [refusal] gold=Cervical Cancer Screening
+Q: What tests are used to screen for cervical cancer?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#324 [refusal] gold=Myositis
+Q: What are the symptoms and treatments for polymyositis and dermatomyositis?
+A: I don't have enough information in my sources to answer that.
+----------------------------------------------------------------------
+#325 [answer] gold=Toe Injuries and Disorders
+Q: What are some common toe problems and how are they treated?
+A: - Corns and bunions can be treated with shoe inserts or special shoes [2].
+- Ingrown toenails can be treated with padding, taping, and sometimes surgery [2].
+- Sprains and dislocations can be treated with rest and padding [2].
+- Fractures (broken bones) may require medicines, rest, and in severe cases, surgery [2].
+----------------------------------------------------------------------
+#326 [answer] gold=Respiratory Failure
+Q: What are the symptoms of respiratory failure?
+A: - Symptoms of respiratory failure include shortness of breath and air hunger [2].
+- Your skin, lips, and fingernails may have a bluish color [2].
+- Rapid breathing and confusion [2].
+- Some people may become very sleepy or lose consciousness [2].
+- They may have arrhythmia (irregular heartbeat) [2].
+- You may have these symptoms if your brain and heart are not getting enough oxygen [2].
+----------------------------------------------------------------------
+#327 [answer] gold=How Much Exercise Do I Need?
+Q: What types of physical activities are best for preschool-aged children?
+A: Preschool children should be physically active throughout the day [2]. They should get both structured and unstructured active play [2]. Structured play includes activities like playing a sport or a game [2]. Unstructured play is creative free play, such as playing on a playground [2].
+----------------------------------------------------------------------
